@@ -1,0 +1,76 @@
+name: oasm
+
+# 1. merge upstream (enthec/webappanalyzer) into main
+# 2. create the oasm branch if it does not exist
+# 3. rebuild oasm as main with every PNG icon converted to SVG
+# The oasm branch is generated: manual commits on it are overwritten by the next run.
+on:
+  schedule:
+    # 03:00 in Vietnam (UTC+7)
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oasm
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          # GITHUB_TOKEN can't push upstream changes to .github/workflows, OASM_TOKEN can
+          token: ${{ secrets.OASM_TOKEN || github.token }}
+
+      - name: set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: .github/workflows/requirements.txt
+
+      - name: configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: sync main with upstream
+        run: |
+          git fetch --no-tags https://github.com/enthec/webappanalyzer.git main
+          git merge --no-edit FETCH_HEAD
+          git push origin main
+
+      - name: build oasm branch
+        run: |
+          if git rev-parse --verify --quiet origin/oasm; then
+            git switch -C oasm origin/oasm
+            # merge commit whose content is main, so it can never conflict and needs no force push
+            git merge -s ours --no-commit main
+            git read-tree -u --reset main
+          else
+            git switch -C oasm main
+          fi
+          python3 scripts/png_to_svg.py
+
+      - name: validate oasm branch
+        run: |
+          python3 -m pip install -r .github/workflows/requirements.txt
+          # not scripts/check.py: it also runs pr_validator, which rejects bulk changes
+          for validator in structure order schema category group technology icon_path; do
+            python3 ".github/workflows/scripts/${validator}_validator.py"
+          done
+
+      - name: push oasm branch
+        run: |
+          git add -A
+          if git rev-parse --verify --quiet MERGE_HEAD || ! git diff --cached --quiet; then
+            git commit -m "chore(icons): convert PNG icons to SVG"
+          fi
+          git push origin oasm
