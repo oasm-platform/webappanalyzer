@@ -260,7 +260,7 @@
       80
     ],
     "description": "FalguniThemes Nisarg is a new fully responsive and translation ready WordPress theme.",
-    "icon": "FalguniThemes.png",
+    "icon": "FalguniThemes.svg",
     "js": {
       "nisargpro_script_vars": ""
     },
@@ -405,7 +405,7 @@
     "html": [
       "<!-- Powered by FaraPy."
     ],
-    "icon": "FaraPy.png",
+    "icon": "FaraPy.svg",
     "implies": [
       "Python"
     ],
@@ -469,7 +469,7 @@
       6
     ],
     "description": "Farfetch Platform Solutions is a full service platform and agency providing end-to-end, multichannel e-commerce solutions for luxury fashion brands under the name Farfetch Black & White.",
-    "icon": "Farfetch.png",
+    "icon": "Farfetch.svg",
     "pricing": [
       "poa"
     ],
@@ -580,7 +580,7 @@
     "html": [
       "<form[^>]+id=\"fastsearch\""
     ],
-    "icon": "FAST ESP.png",
+    "icon": "FAST ESP.svg",
     "website": "https://microsoft.com/enterprisesearch"
   },
   "FAST Search for SharePoint": {
@@ -594,7 +594,7 @@
     "html": [
       "<input[^>]+ name=\"ParametricSearch"
     ],
-    "icon": "FAST Search for SharePoint.png",
+    "icon": "FAST Search for SharePoint.svg",
     "implies": [
       "Microsoft SharePoint",
       "Microsoft ASP.NET"
@@ -789,7 +789,7 @@
       "<a [^>]*href=\"https?://sites\\.fastspring\\.com",
       "<form [^>]*action=\"https?://sites\\.fastspring\\.com"
     ],
-    "icon": "fastspring.png",
+    "icon": "fastspring-png.svg",
     "website": "https://fastspring.com"
   },
   "FastTony": {
@@ -927,7 +927,7 @@
     "cats": [
       6
     ],
-    "icon": "Fbits.png",
+    "icon": "Fbits.svg",
     "js": {
       "fbits": ""
     },
@@ -1045,7 +1045,7 @@
     "cats": [
       36
     ],
-    "icon": "FeedAd.png",
+    "icon": "FeedAd.svg",
     "js": {
       "feedad": ""
     },
@@ -1408,7 +1408,7 @@
         "figma-domain-verification="
       ]
     },
-    "icon": "Figma.png",
+    "icon": "Figma.svg",
     "saas": true,
     "website": "https://www.figma.com"
   },
@@ -1657,7 +1657,7 @@
       76
     ],
     "description": "Findmeashoe is a footwear recommendation portal that aims to improve shopping efficiency and experience of footwear shoppers.",
-    "icon": "Findmeashoe.png",
+    "icon": "Findmeashoe.svg",
     "js": {
       "FmasJavaScript": "",
       "fmasGenderSizeTextVariantIdCollection": "",
@@ -1809,7 +1809,7 @@
     "headers": {
       "Server": "fbs"
     },
-    "icon": "Fireblade.png",
+    "icon": "Fireblade.svg",
     "website": "https://fireblade.com"
   },
   "Firefish Software": {
@@ -1916,7 +1916,7 @@
       "firstid": ""
     },
     "description": "First-id is a French first-party publisher ID solution; it sets the firstid cookie, loads its SDK from cdn.first-id.fr and calls the api-*.prod.first-id.fr endpoints.",
-    "icon": "First-id.png",
+    "icon": "First-id.svg",
     "js": {
       "getFirstIdInfos": ""
     },
@@ -2071,7 +2071,7 @@
       14
     ],
     "description": "jQuery plugin for fluid width video embeds",
-    "icon": "FitVids.JS.png",
+    "icon": "FitVids.JS.svg",
     "oss": true,
     "scriptSrc": [
       "fitvids(?:\\.min)?\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1"
@@ -2393,7 +2393,7 @@
         "flexera-domain-verification-"
       ]
     },
-    "icon": "Flexera.png",
+    "icon": "Flexera.svg",
     "saas": true,
     "website": "https://www.flexera.com"
   },
@@ -2426,7 +2426,7 @@
     "headers": {
       "Content-Security-Policy": "(?:^|[^a-z])flexmail\\.eu"
     },
-    "icon": "Flexmail.png",
+    "icon": "Flexmail.svg",
     "scriptSrc": [
       "\\.flexmail\\.eu/"
     ],
@@ -2455,7 +2455,7 @@
       5
     ],
     "description": "FlexSlider is a free jQuery slider plugin.",
-    "icon": "FlexSlider.png",
+    "icon": "FlexSlider.svg",
     "implies": [
       "jQuery"
     ],
@@ -2904,7 +2904,7 @@
       106
     ],
     "description": "Flow is an ecommerce platform that enables brands and retailers to sell their merchandise to customers internationally by creating localized shopping experiences.",
-    "icon": "Flow.png",
+    "icon": "Flow.svg",
     "js": {
       "flow.cart": "",
       "flow.countryPicker": "",
@@ -3078,7 +3078,7 @@
     "html": [
       "<p id=\"poweredby\">[^<]+<a href=\"https?://fluxbb\\.org/\">"
     ],
-    "icon": "FluxBB.png",
+    "icon": "FluxBB.svg",
     "implies": [
       "PHP"
     ],
@@ -3220,7 +3220,7 @@
     "html": [
       "(?:<a[^>]+>Powered by Flyspray|<map id=\"projectsearchform)"
     ],
-    "icon": "Flyspray.png",
+    "icon": "Flyspray.svg",
     "implies": [
       "PHP"
     ],
@@ -3492,7 +3492,7 @@
       93
     ],
     "description": "Food-Ordering.co.uk is a multi-lingual food ordering system for several hospitality scenarios including online ordering for delivery/takeout, in-store ordering (order at table, room service, self ordering kiosk), telephone ordering with callerID, and table booking.",
-    "icon": "Food-Ordering.co.uk.png",
+    "icon": "Food-Ordering.co.uk.svg",
     "js": {
       "GetOrderAcceptFor": "\\;confidence:25",
       "StoreToC": "\\;confidence:25",
@@ -3739,7 +3739,7 @@
         }
       }
     },
-    "icon": "Fork Awesome.png",
+    "icon": "Fork Awesome.svg",
     "oss": true,
     "website": "https://forkaweso.me"
   },
@@ -4274,7 +4274,7 @@
     "html": [
       "(?:<link [^>]*href=\"[^\\/]*\\/\\/www\\.fortune3\\.com\\/[^\"]*siterate\\/rate\\.css|Powered by <a [^>]*href=\"[^\"]+fortune3\\.com)"
     ],
-    "icon": "Fortune3.png",
+    "icon": "Fortune3.svg",
     "saas": true,
     "scriptSrc": [
       "cartjs\\.php\\?(?:.*&)?s=[^&]*myfortune3cart\\.com"
@@ -4509,7 +4509,7 @@
     "dom": [
       "link[href*='framework7'], .framework7-root, .framework7-modals"
     ],
-    "icon": "framework7.png",
+    "icon": "framework7-png.svg",
     "oss": true,
     "scriptSrc": [
       "(?:\\/(?:js\\/)?)?framework7(?:-((?:\\d+\\.)+\\d+))?(?:\\.custom)?(?:\\.min)?(?:-vue)?_?[\\w\\.]{0,29}\\.js\\;version:\\1",
@@ -4591,7 +4591,7 @@
     "cats": [
       16
     ],
-    "icon": "fraud0.png",
+    "icon": "fraud0.svg",
     "scriptSrc": [
       "(?:api|bt)\\.fraud0\\.com/"
     ],
@@ -4664,7 +4664,7 @@
     "headers": {
       "Server": "FreeBSD(?: ([\\d.]+))?\\;version:\\1"
     },
-    "icon": "FreeBSD.png",
+    "icon": "FreeBSD.svg",
     "website": "https://freebsd.org"
   },
   "Freedom Farmers": {
@@ -4731,7 +4731,7 @@
     "cats": [
       36
     ],
-    "icon": "Freestar.png",
+    "icon": "Freestar.svg",
     "js": {
       "freestar": ""
     },
@@ -4746,7 +4746,7 @@
     "html": [
       "<!-- \\* FreeTextBox v\\d \\((\\d+\\.\\d+\\.\\d+)\\;version:\\1"
     ],
-    "icon": "FreeTextBox.png",
+    "icon": "FreeTextBox.svg",
     "implies": [
       "Microsoft ASP.NET"
     ],
@@ -4779,7 +4779,7 @@
       "img[src*=\"fwmrm.net\"]",
       "iframe[src*=\"fwmrm.net\"]"
     ],
-    "icon": "FreeWheel.png",
+    "icon": "FreeWheel.svg",
     "scriptSrc": [
       "fwmrm\\.net"
     ],
@@ -4807,7 +4807,7 @@
       100
     ],
     "description": "Frequently Bought Together is a Shopify app which add Amazon-like 'Customers Who Bought This Item Also Bought' product recommendations to your store.",
-    "icon": "Frequently Bought Together.png",
+    "icon": "Frequently Bought Together.svg",
     "pricing": [
       "freemium",
       "low",
@@ -5027,7 +5027,7 @@
     "headers": {
       "X-Friendica-Version": "^([\\d.]+)\\;version:\\1"
     },
-    "icon": "Friendica.png",
+    "icon": "Friendica.svg",
     "meta": {
       "generator": "^Friendica ([\\d.]+)\\;version:\\1"
     },
@@ -5310,7 +5310,7 @@
     ],
     "cpe": "cpe:2.3:a:microsoft:frontpage:*:*:*:*:*:*:*:*",
     "description": "FrontPage is a program for developing and maintaining websites.",
-    "icon": "FrontPage.png",
+    "icon": "FrontPage.svg",
     "meta": {
       "ProgId": "^FrontPage\\.",
       "generator": "Microsoft FrontPage(?:\\s((?:Express )?[\\d.]+))?\\;version:\\1"
@@ -5514,7 +5514,7 @@
       59
     ],
     "description": "fullPage.js a jQuery and vanilla JavaScript plugin for fullscreen scrolling websites.",
-    "icon": "fullPage.js.png",
+    "icon": "fullPage.js.svg",
     "implies": [
       "jQuery"
     ],
@@ -5698,7 +5698,7 @@
     "dom": [
       "a[href*='.funnelcockpit.com/'][target='_blank'], iframe[src*='.funnelcockpit.com/']"
     ],
-    "icon": "FunnelCockpit.png",
+    "icon": "FunnelCockpit.svg",
     "pricing": [
       "mid",
       "recurring"
@@ -5806,7 +5806,7 @@
       6
     ],
     "description": "FurnitureDealer is the internet partner of more than 100 leading local full service brick and mortar furniture retailers.",
-    "icon": "FurnitureDealer.png",
+    "icon": "FurnitureDealer.svg",
     "pricing": [
       "poa"
     ],
@@ -5835,7 +5835,7 @@
     "cats": [
       36
     ],
-    "icon": "Fusion Ads.png",
+    "icon": "Fusion Ads.svg",
     "js": {
       "_fusion": ""
     },

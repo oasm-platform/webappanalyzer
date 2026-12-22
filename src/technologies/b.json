@@ -278,7 +278,7 @@
       10
     ],
     "description": "Baidu Analytics (百度统计) is a free tool for tracking and reporting traffic data of users visiting your site.",
-    "icon": "Baidu Tongji.png",
+    "icon": "Baidu Tongji.svg",
     "scriptSrc": [
       "hm\\.baidu\\.com/hm?\\.js"
     ],
@@ -442,7 +442,7 @@
     "headers": {
       "X-Powered-By": "Banshee PHP framework v([\\d\\.]+)\\;version:\\1"
     },
-    "icon": "Banshee.png",
+    "icon": "Banshee.svg",
     "implies": [
       "PHP"
     ],
@@ -575,7 +575,7 @@
       1
     ],
     "description": "Base44 is an AI-powered, no-code platform that lets users build functional web apps from natural language prompts instead of writing code.",
-    "icon": "Base44.png",
+    "icon": "Base44.svg",
     "meta": {
       "apple-mobile-web-app-title": "base44"
     },
@@ -667,7 +667,7 @@
     "cats": [
       59
     ],
-    "icon": "basket.js.png",
+    "icon": "basket.js.svg",
     "js": {
       "basket.isValidItem": ""
     },
@@ -1187,7 +1187,7 @@
       71
     ],
     "description": "belboon is a German affiliate marketing network that tracks conversions and traffic through its belboon container tags.",
-    "icon": "belboon.png",
+    "icon": "belboon.svg",
     "js": {
       "belboonTag": ""
     },
@@ -1385,7 +1385,7 @@
     "html": [
       "<a [^>]*href=['\"]http[s]?://www\\.bet365"
     ],
-    "icon": "bet365.png",
+    "icon": "bet365.svg",
     "website": "https://www.bet365affiliates.com"
   },
   "BeTheme": {
@@ -1431,7 +1431,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/better-click-to-tweet/']"
     ],
-    "icon": "Better Click To Tweet.png",
+    "icon": "Better Click To Tweet.svg",
     "oss": true,
     "pricing": [
       "mid",
@@ -1447,7 +1447,7 @@
       100
     ],
     "description": "Better Price is a Shopify app which provide coupons to real leads only when discounted price is requested build by Architechpro.",
-    "icon": "Better Price.png",
+    "icon": "Better Price.svg",
     "implies": [
       "Shopify"
     ],
@@ -1793,7 +1793,7 @@
     ],
     "cpe": "cpe:2.3:a:bigace:bigace:*:*:*:*:*:*:*:*",
     "description": "Bigace is a free open-source content management developed in PHP and JavaScript that uses a MySQL or ADOdb environment.",
-    "icon": "BIGACE.png",
+    "icon": "BIGACE.svg",
     "implies": [
       "PHP"
     ],
@@ -2000,7 +2000,7 @@
     "html": [
       "(?:Diese <a href=[^>]+bigware\\.de|<a href=[^>]+/main_bigware_\\d+\\.php)"
     ],
-    "icon": "Bigware.png",
+    "icon": "Bigware.svg",
     "implies": [
       "PHP"
     ],
@@ -2301,7 +2301,7 @@
     "cats": [
       36
     ],
-    "icon": "BittAds.png",
+    "icon": "BittAds.svg",
     "js": {
       "bitt": ""
     },
@@ -2326,7 +2326,7 @@
     "cats": [
       6
     ],
-    "icon": "bizweb.png",
+    "icon": "bizweb.svg",
     "js": {
       "Bizweb": ""
     },
@@ -2529,7 +2529,7 @@
       7
     ],
     "description": "Blessing Skin is a plubin that brings your custom skins back in offline Minecraft servers.",
-    "icon": "Blessing Skin.png",
+    "icon": "Blessing Skin.svg",
     "implies": [
       "Laravel"
     ],
@@ -3059,7 +3059,7 @@
       20
     ],
     "description": "Bluefish is a free software text editor with a variety of tools for programming in general and the development of websites.",
-    "icon": "Bluefish.png",
+    "icon": "Bluefish.svg",
     "meta": {
       "generator": "Bluefish(?:\\s([\\d.]+))?\\;version:\\1"
     },
@@ -3460,7 +3460,7 @@
       52
     ],
     "description": "BoldChat is a live chat platform.",
-    "icon": "BoldChat.png",
+    "icon": "BoldChat.svg",
     "pricing": [
       "poa"
     ],
@@ -3557,7 +3557,7 @@
       51
     ],
     "description": "Bold Page Builder is a plugin or a theme component that allows users to structure and design responsive pages.",
-    "icon": "Bold Page Builder.png",
+    "icon": "Bold Page Builder.svg",
     "requires": [
       "WordPress"
     ],
@@ -3744,7 +3744,7 @@
     "cats": [
       97
     ],
-    "icon": "Bombora.png",
+    "icon": "Bombora.svg",
     "scripts": [
       "ml314\\.com"
     ],
@@ -3782,7 +3782,7 @@
     "html": [
       "Powered by <a[^>]+href=\"https?://(?:www\\.)?cibonfire\\.com[^>]*>Bonfire v([^<]+)\\;version:\\1"
     ],
-    "icon": "Bonfire.png",
+    "icon": "Bonfire.svg",
     "implies": [
       "CodeIgniter"
     ],
@@ -3830,7 +3830,7 @@
     "dom": [
       "a[href*='bookme.name']"
     ],
-    "icon": "Book Like A Boss.png",
+    "icon": "Book Like A Boss.svg",
     "website": "https://www.booklikeaboss.com/"
   },
   "Book N Pay": {
@@ -3948,7 +3948,7 @@
     "dom": [
       "a[href*='bookedin.com']"
     ],
-    "icon": "Bookedin.png",
+    "icon": "Bookedin.svg",
     "scriptSrc": [
       "scheduler\\.bookedin\\.com"
     ],
@@ -4109,7 +4109,7 @@
     "dom": [
       "[class='bpa-frontend-main-container']"
     ],
-    "icon": "BookingPress.png",
+    "icon": "BookingPress.svg",
     "requires": [
       "WordPress"
     ],
@@ -4203,7 +4203,7 @@
     "html": [
       "<iframe [^>]*src=[\"\\']https://[^/]+\\.booknetic\\.com/[^\"\\']*"
     ],
-    "icon": "Booknetic.png",
+    "icon": "Booknetic.svg",
     "website": "https://booknetic.com/"
   },
   "BookStack": {
@@ -4232,7 +4232,7 @@
       "<script[^>]*src=['\"]//booksteam\\.com/booknowscript\\.ashx[^'\"]*['\"][^>]*></script>",
       "<a[^>]*href=['\"]http://booksteam\\.com/[^'\"]*['\"][^>]*>.*?</a>"
     ],
-    "icon": "Booksteam.png",
+    "icon": "Booksteam.svg",
     "website": "https://booksteam.com/"
   },
   "Bookster": {
@@ -4341,7 +4341,7 @@
     "dom": [
       "a[href='https://github.com/bookwyrm-social/bookwyrm']"
     ],
-    "icon": "BookWyrm.png",
+    "icon": "BookWyrm.svg",
     "oss": true,
     "scriptSrc": [
       "/static/js/bookwyrm\\.[0-9a-f]+\\.js"
@@ -4453,7 +4453,7 @@
       92
     ],
     "description": "The Page Speed Optimizer is a Shopify app built by BoosterApps.",
-    "icon": "BoosterApps.png",
+    "icon": "BoosterApps.svg",
     "pricing": [
       "freemium"
     ],
@@ -4470,7 +4470,7 @@
       59
     ],
     "description": "Bootbox.js is a small JavaScript library which allows you to create custom modal dialogs using Bootstrap modals, without having to worry about creating, managing, or removing any of the required DOM elements or JavaScript event handlers.",
-    "icon": "Bootbox.js.png",
+    "icon": "Bootbox.js.svg",
     "oss": true,
     "scriptSrc": [
       "(?:((?:\\d+\\.)+\\d+)\\/)?bootbox(?:\\.min)?\\.js\\;version:\\1"
@@ -4588,7 +4588,7 @@
       31
     ],
     "description": "BootstrapCDN is a powerful and reliable Content Delivery Network (CDN) that delivers static resources, including CSS, JavaScript, and font files, for the widely-used Bootstrap framework. By leveraging multiple server locations worldwide, BootstrapCDN accelerates website loading times, ensuring a smooth and visually appealing user experience. Additionally, it ensures website compatibility with various devices and browsers. The service reduces bandwidth usage and server load, improving web performance for developers and end-users alike.",
-    "icon": "BootstrapCDN.png",
+    "icon": "BootstrapCDN.svg",
     "oss": true,
     "scriptSrc": [
       "bootstrapcdn\\.com\\/bootstrap\\/((?:\\d+\\.)+\\d+)?(?:\\/js\\/)?bootstrap(?:\\.min)?\\.js\\;version:\\1"
@@ -5037,7 +5037,7 @@
     "dom": [
       "div#bowtie-widget-container"
     ],
-    "icon": "Bowtie.png",
+    "icon": "Bowtie.svg",
     "js": {
       "bowtieDataToken": ""
     },
@@ -5057,7 +5057,7 @@
         "box-domain-verification="
       ]
     },
-    "icon": "Box.png",
+    "icon": "Box.svg",
     "saas": true,
     "website": "https://www.box.com"
   },
@@ -5139,7 +5139,7 @@
       76
     ],
     "description": "BrainSINS is a personalisation technology and ecommerce analytics services to online retailers.",
-    "icon": "BrainSINS.png",
+    "icon": "BrainSINS.svg",
     "js": {
       "BrainSINS": "",
       "BrainSINSRecommender": "",
@@ -5389,7 +5389,7 @@
       76
     ],
     "description": "Breinify is a powerful personalisation engine that enables brands to create personalised digital experiences at an individual level across web, e-mail, SMS and app channels.",
-    "icon": "Breinify.png",
+    "icon": "Breinify.svg",
     "js": {
       "Breinify.version": "([\\d\\.]+)\\;version:\\1"
     },
@@ -5493,7 +5493,7 @@
     "cats": [
       14
     ],
-    "icon": "BridTV.png",
+    "icon": "BridTV.svg",
     "js": {
       "BridChromePlugin": "",
       "bridCanRunAds": ""
@@ -5548,7 +5548,7 @@
       74
     ],
     "description": "BrightInfo is an automated content personalisation solution.",
-    "icon": "BrightInfo.png",
+    "icon": "BrightInfo.svg",
     "js": {
       "_BI_": "\\;confidence:50",
       "_biq": "\\;confidence:50",
@@ -5605,7 +5605,7 @@
       87
     ],
     "description": "Brilliant Web-to-Lead plugin facilitates the technical integration between WordPress installations and Salesforce CRM accounts, enabling the exchange and synchronization of data.",
-    "icon": "Brilliant Web-to-Lead.png",
+    "icon": "Brilliant Web-to-Lead.svg",
     "implies": [
       "Salesforce"
     ],
@@ -5752,7 +5752,7 @@
       36
     ],
     "description": "Broadstreet is an ad manager that caters specifically to the needs of direct, digital ad sales.",
-    "icon": "Broadstreet.png",
+    "icon": "Broadstreet.svg",
     "js": {
       "broadstreet": ""
     },
@@ -5841,7 +5841,7 @@
       59
     ],
     "description": "Browser-update.org is a tool to unobtrusively notify visitors that they should update their web browser in order to use your website.",
-    "icon": "Browser-Update.org.png",
+    "icon": "Browser-Update.org.svg",
     "js": {
       "$bu_.version": "^([\\d\\.]+)$\\;version:\\1",
       "$bu_getBrowser": ""
@@ -5852,7 +5852,7 @@
     "cats": [
       1
     ],
-    "icon": "BrowserCMS.png",
+    "icon": "BrowserCMS.svg",
     "implies": [
       "Ruby"
     ],
@@ -5971,7 +5971,7 @@
     "cats": [
       10
     ],
-    "icon": "BSmartData.png",
+    "icon": "BSmartData.svg",
     "scripts": [
       "pixel\\.bsmartdata\\.com"
     ],
@@ -6077,7 +6077,7 @@
     "dom": [
       "a.buffer-add-button"
     ],
-    "icon": "Buffer button and social widgets.png",
+    "icon": "Buffer button and social widgets.svg",
     "scriptSrc": [
       "static\\.buffer(?:app)?\\.com/js/button",
       "d389zggrogs7qo\\.cloudfront\\.net/js/button"
@@ -6612,7 +6612,7 @@
       59
     ],
     "description": "Add a respsonsive image slider to any website.",
-    "icon": "bxSlider.png",
+    "icon": "bxSlider.svg",
     "oss": true,
     "pricing": [
       "low",

@@ -57,7 +57,7 @@
       92
     ],
     "description": "a3 Lazy Load is a mobile oriented, very simple to use plugin that will speed up sites page load speed.",
-    "icon": "a3.png",
+    "icon": "a3.svg",
     "js": {
       "a3_lazyload_extend_params": "",
       "a3_lazyload_params": ""
@@ -209,7 +209,7 @@
       10
     ],
     "description": "Abla is a French privacy-friendly, cookieless web analytics service.",
-    "icon": "Abla.png",
+    "icon": "Abla.svg",
     "scriptSrc": [
       "s\\.abla\\.io/abla\\.js"
     ],
@@ -344,7 +344,7 @@
     "dom": [
       "a[style*='.accentuate.io/'], a[data-bg*='.accentuate.io/'], div[style*='.accentuate.io/'], img[src*='.accentuate.io/'], img[data-src*='.accentuate.io/']"
     ],
-    "icon": "Accentuate Custom Fields.png",
+    "icon": "Accentuate Custom Fields.svg",
     "pricing": [
       "freemium",
       "mid",
@@ -428,7 +428,7 @@
       68
     ],
     "description": "Accessibility Toolbar Plugin is an accessibility component without dependencies (clean javascript), including a variety of tools.",
-    "icon": "Accessibility Toolbar Plugin.png",
+    "icon": "Accessibility Toolbar Plugin.svg",
     "js": {
       "MicAccessTool.prototype.openCloseBoxKeyboard": ""
     },
@@ -443,7 +443,7 @@
     "dom": [
       "a[href*='accessible360.com/'][target='_blank'], a[href*='accessible360.com/'] > img"
     ],
-    "icon": "Accessible360.png",
+    "icon": "Accessible360.svg",
     "pricing": [
       "poa"
     ],
@@ -529,7 +529,7 @@
     "dom": [
       "link[href*='//acconsento.click/']"
     ],
-    "icon": "Acconsento.click.png",
+    "icon": "Acconsento.click.svg",
     "js": {
       "AcconsentoAPI": "",
       "acconsentoCreateElement": ""
@@ -582,7 +582,7 @@
       24
     ],
     "description": "Ace is an embeddable code editor written in JavaScript.",
-    "icon": "Ace.png",
+    "icon": "Ace.svg",
     "js": {
       "ace.EditSession": "",
       "ace.Editor": "",
@@ -678,7 +678,7 @@
       47
     ],
     "description": "Acquia Cloud IDE is a browser-based source code editor and a Drupal development stack running on the Acquia Cloud Platform.",
-    "icon": "acquia-cloud-ide.png",
+    "icon": "acquia-cloud-ide.svg",
     "implies": [
       "Acquia Cloud Platform"
     ],
@@ -753,7 +753,7 @@
     "headers": {
       "content-security-policy": "content-hub\\.acquia\\.com"
     },
-    "icon": "acquia-content-hub.png",
+    "icon": "acquia-content-hub.svg",
     "implies": [
       "Acquia Cloud Platform"
     ],
@@ -774,7 +774,7 @@
     "dom": [
       "[data-function*='Agilone']"
     ],
-    "icon": "acquia-cdp.png",
+    "icon": "acquia-cdp.svg",
     "js": {
       "$A1": "",
       "$A1Config": "",
@@ -796,7 +796,7 @@
     "dom": [
       "[data-lift-slot]"
     ],
-    "icon": "acquia-personalization.png",
+    "icon": "acquia-personalization.svg",
     "implies": [
       "Acquia Cloud Platform\\;confidence:95"
     ],
@@ -956,7 +956,7 @@
       "SmartFocus": ""
     },
     "description": "Actito is an agile SaaS marketing automation platform.",
-    "icon": "Actito.png",
+    "icon": "Actito.svg",
     "js": {
       "_actGoal": "",
       "smartFocus": ""
@@ -1125,7 +1125,7 @@
       36
     ],
     "description": "Ad-Shield is an adblock-recovery layer; publisher pages load its loader from html-load.com and talk to content-loader.com.",
-    "icon": "Ad-Shield.png",
+    "icon": "Ad-Shield.svg",
     "scriptSrc": [
       "[/.](?:html-load|content-loader)\\.com/"
     ],
@@ -1317,7 +1317,7 @@
       36
     ],
     "description": "AdBridg is a bidding solutions provider for publishers looking to maximize their programmatic revenues.",
-    "icon": "AdBridg.png",
+    "icon": "AdBridg.svg",
     "js": {
       "AdBridg.cmd": ""
     },
@@ -1415,7 +1415,7 @@
     "html": [
       "\\.js\\?aw='.*?\\+.*?dl;"
     ],
-    "icon": "Addingwell SST.png",
+    "icon": "Addingwell SST.svg",
     "website": "https://www.addingwell.com"
   },
   "Addsearch": {
@@ -1634,7 +1634,7 @@
       36
     ],
     "description": "AdGrid is a header-bidding and ad management platform that helps publishers monetize their inventory.",
-    "icon": "AdGrid.png",
+    "icon": "AdGrid.svg",
     "js": {
       "adgridConfig": "",
       "adgridFqdn": "",
@@ -1667,7 +1667,7 @@
     "cats": [
       36
     ],
-    "icon": "AdInfinity.png",
+    "icon": "AdInfinity.svg",
     "scriptSrc": [
       "adinfinity\\.com\\.au"
     ],
@@ -1745,7 +1745,7 @@
       36
     ],
     "description": "Admatic is a Turkish advertising and supply-side platform (SSP) that serves ads via header bidding and programmatic exchanges.",
-    "icon": "Admatic.png",
+    "icon": "Admatic.svg",
     "scriptSrc": [
       "\\.admatic\\.com\\.tr/"
     ],
@@ -1914,7 +1914,7 @@
     "headers": {
       "X-Advertising-By": "adnegah\\.net"
     },
-    "icon": "Adnegah.png",
+    "icon": "Adnegah.svg",
     "scriptSrc": [
       "\\.adnegah\\.net/"
     ],
@@ -1924,7 +1924,7 @@
     "cats": [
       36
     ],
-    "icon": "Adnuntius.png",
+    "icon": "Adnuntius.svg",
     "scripts": [
       "cdn\\.adnuntius\\.com/adn\\.js"
     ],
@@ -2045,7 +2045,7 @@
       42
     ],
     "description": "Dynamic Tag Management (DTM) is a tag management solution for Adobe Experience Cloud applications and others.",
-    "icon": "adobedtm.png",
+    "icon": "adobedtm.svg",
     "js": {
       "_satellite.buildDate": ""
     },
@@ -2071,7 +2071,7 @@
     "cats": [
       17
     ],
-    "icon": "Adobe Edge Web Fonts.png",
+    "icon": "Adobe Edge Web Fonts.svg",
     "scriptSrc": [
       "use\\.edgefonts\\.net"
     ],
@@ -2211,7 +2211,7 @@
     ],
     "cpe": "cpe:2.3:a:adobe:golive:*:*:*:*:*:*:*:*",
     "description": "Adobe GoLive is a WYSIWYG HTML editor and web site management application.",
-    "icon": "Adobe GoLive.png",
+    "icon": "Adobe GoLive.svg",
     "meta": {
       "generator": "Adobe GoLive(?:\\s([\\d.]+))?\\;version:\\1"
     },
@@ -2407,7 +2407,7 @@
     "dom": [
       "link[href*='.adriver.ru'], img[src*='.adriver.ru'], iframe[src*='.adriver.ru']"
     ],
-    "icon": "AdRiver.png",
+    "icon": "AdRiver.svg",
     "js": {
       "AdriverCounter": "",
       "AdriverPrebid": "",
@@ -2495,7 +2495,7 @@
       36
     ],
     "description": "AdThrive is an online advertising network aka ad provider for bloggers for blog monetisation.",
-    "icon": "AdThrive.png",
+    "icon": "AdThrive.svg",
     "js": {
       "adthrive": "",
       "adthriveVideosInjected": ""
@@ -2586,7 +2586,7 @@
       "img[src*=\"ads.adventive.com/\"]",
       "iframe[src*=\"ads.adventive.com/\"]"
     ],
-    "icon": "Adventive.png",
+    "icon": "Adventive.svg",
     "scriptSrc": [
       "ads\\.adventive\\.com/"
     ],
@@ -2599,7 +2599,7 @@
     "cats": [
       36
     ],
-    "icon": "Advert Stream.png",
+    "icon": "Advert Stream.svg",
     "js": {
       "advst_is_above_the_fold": ""
     },
@@ -2650,7 +2650,7 @@
     "cats": [
       36
     ],
-    "icon": "Advisible.png",
+    "icon": "Advisible.svg",
     "scripts": [
       "//cdn\\.advisible\\.com"
     ],
@@ -2718,7 +2718,7 @@
     "headers": {
       "X-Powered-By": "^(?:E2\\s)?Aegea\\s(?:v)?([\\d\\.]+)\\;version:\\1"
     },
-    "icon": "Aegea.png",
+    "icon": "Aegea.svg",
     "implies": [
       "PHP",
       "jQuery"
@@ -2788,7 +2788,7 @@
     "dom": [
       "img[src*='banners.affiliatefuture.com']"
     ],
-    "icon": "Affiliate Future.png",
+    "icon": "Affiliate Future.svg",
     "scriptSrc": [
       "tags\\.affiliatefuture\\.com"
     ],
@@ -3009,7 +3009,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/age-gate/'], .age-gate, .age-gate-form, button[name='age_gate[confirm]']"
     ],
-    "icon": "Age Gate.png",
+    "icon": "Age Gate.svg",
     "js": {
       "age_gate": ""
     },
@@ -3228,7 +3228,7 @@
     "cats": [
       36
     ],
-    "icon": "AIDEM Technologies.png",
+    "icon": "AIDEM Technologies.svg",
     "scripts": [
       "//zero\\.aidemsrv\\.com/dist/prebid\\.js",
       "stream\\.aidemsrv\\.com/lib/stream\\.js"
@@ -3528,7 +3528,7 @@
       100
     ],
     "description": "AiSpeed is a shopify app focused on improving site speed.",
-    "icon": "AiSpeed.png",
+    "icon": "AiSpeed.svg",
     "implies": [
       "Shopify"
     ],
@@ -4136,7 +4136,7 @@
       110
     ],
     "description": "Alia is a Shopify app to design Email and SMS sign-up pop-up units",
-    "icon": "Alia.png",
+    "icon": "Alia.svg",
     "implies": [
       "Shopify"
     ],
@@ -4429,7 +4429,7 @@
     "cats": [
       12
     ],
-    "icon": "AlloyUI.png",
+    "icon": "AlloyUI.svg",
     "implies": [
       "Bootstrap",
       "YUI"
@@ -4621,7 +4621,7 @@
     ],
     "cpe": "cpe:2.3:a:alternc:alternc:*:*:*:*:*:*:*:*",
     "description": "AlternC is a set of software management on Linux shared hosting.",
-    "icon": "AlternC.png",
+    "icon": "AlternC.svg",
     "oss": true,
     "requires": [
       "Debian"
@@ -4640,7 +4640,7 @@
     "html": [
       "<a href=\"http://www.altervista.org\">Altervista</a>"
     ],
-    "icon": "Altervista Platform.png",
+    "icon": "Altervista Platform.svg",
     "website": "https://altervista.com"
   },
   "Altis": {
@@ -4754,7 +4754,7 @@
       20
     ],
     "description": "Amaya is an open-source web browser editor to create and update documents on the web.",
-    "icon": "Amaya.png",
+    "icon": "Amaya.svg",
     "meta": {
       "generator": "Amaya(?: V?([\\d.]+[a-z]))?\\;version:\\1"
     },
@@ -4766,7 +4766,7 @@
       59
     ],
     "description": "Amaze UI is a mobile-first JavaScript library designed to simplify front-end development.",
-    "icon": "Amaze UI.png",
+    "icon": "Amaze UI.svg",
     "oss": true,
     "scriptSrc": [
       "(?:((?:\\d+\\.)+\\d+)\\/(?:js\\/)?)?amazeui(?:\\/js\\/jquery)?(?:\\.widgets)?(?:\\.helper)?(?:\\.legacy)?(?:\\.min)?\\.js\\;version:\\1"
@@ -5150,7 +5150,7 @@
       1
     ],
     "cpe": "cpe:2.3:a:ametys:ametys:*:*:*:*:*:*:*:*",
-    "icon": "Ametys.png",
+    "icon": "Ametys.svg",
     "implies": [
       "Java"
     ],
@@ -5341,7 +5341,7 @@
       59
     ],
     "description": "AmplifyJS is a set of components designed to solve common web application problems with a simplistic API. Amplify's goal is to simplify all forms of data handling by providing a unified API for various data sources.",
-    "icon": "Amplify JS.png",
+    "icon": "Amplify JS.svg",
     "oss": true,
     "scriptSrc": [
       "(?:((?:\\d+\\.)+\\d+)\\/)?amplify(?:-production)?(?:\\.core)?(?:\\.store)?(?:\\.min)?(?:[-\\.][\\d\\w]{0,40})?\\.js\\;version:\\1"
@@ -5593,7 +5593,7 @@
     "cats": [
       36
     ],
-    "icon": "Anetwork.png",
+    "icon": "Anetwork.svg",
     "scriptSrc": [
       "static-cdn\\.anetwork\\.ir/"
     ],
@@ -5801,7 +5801,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/animate-it/']"
     ],
-    "icon": "Animate It.png",
+    "icon": "Animate It.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -6952,7 +6952,7 @@
       36
     ],
     "description": "APPLOVIN is an advertising platform.",
-    "icon": "APPLOVIN.png",
+    "icon": "APPLOVIN.svg",
     "scriptSrc": [
       "\\.applovin\\.com"
     ],
@@ -7807,7 +7807,7 @@
     "html": [
       "arttrk\\.com/pixel"
     ],
-    "icon": "ArtsAI.png",
+    "icon": "ArtsAI.svg",
     "website": "https://artsai.com",
     "xhr": [
       "arttrk\\.com"
@@ -7953,7 +7953,7 @@
       27
     ],
     "description": "AsciiDoc is a text document format for writing documentation, slideshows, web pages, man pages and blogs. AsciiDoc files can be translated to many formats including HTML, PDF, EPUB, man page.",
-    "icon": "AsciiDoc.png",
+    "icon": "AsciiDoc.svg",
     "js": {
       "asciidoc": ""
     },
@@ -7968,7 +7968,7 @@
     ],
     "cpe": "cpe:2.3:a:asciidoctor:asciidoctor:*:*:*:*:*:*:*:*",
     "description": "Asciidoctor is an open-source text processor and publishing toolchain, written in Ruby, for converting AsciiDoc content to HTML 5, DocBook 5, and other formats.",
-    "icon": "Asciidoctor.png",
+    "icon": "Asciidoctor.svg",
     "implies": [
       "Ruby"
     ],
@@ -8175,7 +8175,7 @@
       18
     ],
     "description": "ASP.NET Boilerplate is a general purpose application framework especially designed for new modern web applications. It uses already familiar tools and implements best practices around them to provide you a SOLID development experience.",
-    "icon": "aspnetboilerplate.png",
+    "icon": "aspnetboilerplate.svg",
     "implies": [
       "Microsoft ASP.NET"
     ],
@@ -8774,7 +8774,7 @@
     "dom": [
       "link[href*='cdn.atshop.io']"
     ],
-    "icon": "ATSHOP.png",
+    "icon": "ATSHOP.svg",
     "pricing": [
       "low",
       "recurring"
@@ -8885,7 +8885,7 @@
     "cats": [
       1
     ],
-    "icon": "audienzz.png",
+    "icon": "audienzz.svg",
     "js": {
       "audienzz": ""
     },
@@ -8933,7 +8933,7 @@
     "dom": [
       "#audion360-podcast-player-init, .audion-reader"
     ],
-    "icon": "Audion.png",
+    "icon": "Audion.svg",
     "scriptSrc": [
       "\\.360\\.audion\\.fm/"
     ],
@@ -9323,7 +9323,7 @@
       36
     ],
     "description": "Automatad is a digital media products company that provides a suite of programmatic monetisation solutions.",
-    "icon": "automatad.png",
+    "icon": "automatad.svg",
     "scriptSrc": [
       "//go\\.automatad\\.com/"
     ],
@@ -9679,7 +9679,7 @@
     "cats": [
       36
     ],
-    "icon": "AvantisVideo.png",
+    "icon": "AvantisVideo.svg",
     "js": {
       "avantisJS": ""
     },
@@ -9910,7 +9910,7 @@
       10
     ],
     "cpe": "cpe:2.3:a:laurent_destailleur:awstats:*:*:*:*:*:*:*:*",
-    "icon": "AWStats.png",
+    "icon": "AWStats.svg",
     "implies": [
       "Perl"
     ],
@@ -10098,7 +10098,7 @@
       69
     ],
     "description": "Azure Active Directory B2C is a customer identity access management (CIAM) solution.",
-    "icon": "AzureADB2C.png",
+    "icon": "AzureADB2C.svg",
     "implies": [
       "Azure"
     ],

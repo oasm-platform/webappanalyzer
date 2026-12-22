@@ -83,7 +83,7 @@
       76
     ],
     "description": "Zakeke is a product customisation tool compatible with services and apps mostly used to manage ecommerce store.",
-    "icon": "Zakeke.png",
+    "icon": "Zakeke.svg",
     "js": {
       "zakekeBoot": "",
       "zakekeCustomizeLabel": "",
@@ -103,7 +103,7 @@
       76
     ],
     "description": "Zakeke Interactive Product Designer lets customers personalise any product and visualise how they’ll look before checking out.",
-    "icon": "Zakeke.png",
+    "icon": "Zakeke.svg",
     "implies": [
       "Zakeke"
     ],
@@ -126,7 +126,7 @@
       76
     ],
     "description": "Zakeke Visual Customizer is a cloud-connected visual ecommerce tool that allows brands and retailers to offer live, personalised, 2D, 3D, and augmented reality (AR) functionality for their products.",
-    "icon": "Zakeke.png",
+    "icon": "Zakeke.svg",
     "implies": [
       "Zakeke"
     ],
@@ -228,7 +228,7 @@
     "html": [
       "<img [^>]*src=\"[^\"]+ad\\.zanox\\.com"
     ],
-    "icon": "Zanox.png",
+    "icon": "Zanox.svg",
     "js": {
       "zanox": ""
     },
@@ -367,7 +367,7 @@
       72
     ],
     "description": "Zeeg is an appointment-scheduling platform whose booking widgets are embedded via assets.zeeg.me.",
-    "icon": "Zeeg.png",
+    "icon": "Zeeg.svg",
     "js": {
       "Zeeg": ""
     },
@@ -415,7 +415,7 @@
     "cats": [
       6
     ],
-    "icon": "Zen Cart.png",
+    "icon": "Zen Cart.svg",
     "meta": {
       "generator": "Zen Cart"
     },
@@ -624,7 +624,7 @@
     "dom": [
       "script#ze-snippet"
     ],
-    "icon": "Zendesk Widget.png",
+    "icon": "Zendesk Widget.svg",
     "js": {
       "zEACLoaded": "",
       "zEmbed": ""
@@ -639,7 +639,7 @@
       7
     ],
     "description": "Zenfolio is a photography website builder.",
-    "icon": "Zenfolio.png",
+    "icon": "Zenfolio.svg",
     "js": {
       "Zenfolio": ""
     },
@@ -841,7 +841,7 @@
     "cats": [
       59
     ],
-    "icon": "Zepto.png",
+    "icon": "Zepto.svg",
     "js": {
       "Zepto": ""
     },
@@ -1033,7 +1033,7 @@
       59
     ],
     "description": "Ziggy is a library that allows using Laravel named routes in JavaScript.",
-    "icon": "Ziggy.png",
+    "icon": "Ziggy.svg",
     "implies": [
       "Laravel",
       "Inertia.js"
@@ -1097,7 +1097,7 @@
       11
     ],
     "description": "Zimbra is a is a collaborative software suite that includes an email server and a web client.",
-    "icon": "Zinnia.png",
+    "icon": "Zinnia.svg",
     "implies": [
       "Django"
     ],
@@ -1215,7 +1215,7 @@
       "X-B3-SpanId": "",
       "X-B3-TraceId": ""
     },
-    "icon": "Zipkin.png",
+    "icon": "Zipkin.svg",
     "website": "https://zipkin.io/"
   },
   "Zipleads": {
@@ -1242,7 +1242,7 @@
       52
     ],
     "description": "Zipteams is a live chat solution.",
-    "icon": "Zipteams.png",
+    "icon": "Zipteams.svg",
     "js": {
       "ZipteamsWidget": ""
     },
@@ -1296,7 +1296,7 @@
       95
     ],
     "description": "Zmags Creator enables marketers to design and publish endless types of interactive digital experiences without coding.",
-    "icon": "Zmags Creator.png",
+    "icon": "Zmags Creator.svg",
     "js": {
       "__zmags": ""
     },
@@ -1625,7 +1625,7 @@
         "zoom-domain-verification="
       ]
     },
-    "icon": "Zoom.png",
+    "icon": "Zoom.svg",
     "saas": true,
     "website": "https://www.zoom.com"
   },
@@ -1633,7 +1633,7 @@
     "cats": [
       36
     ],
-    "icon": "Zoomd.png",
+    "icon": "Zoomd.svg",
     "js": {
       "Zoomd": ""
     },

@@ -29,7 +29,7 @@
       "<div id=\"gsNavBar\" class=\"gcBorder1\">",
       "<a href=\"http://gallery\\.sourceforge\\.net\"><img[^>]+Powered by Gallery\\s*(?:(?:v|Version)\\s*([0-9.]+))?\\;version:\\1"
     ],
-    "icon": "Gallery.png",
+    "icon": "Gallery.svg",
     "js": {
       "$.fn.gallery_valign": "",
       "galleryAuthToken": ""
@@ -63,7 +63,7 @@
     "cats": [
       10
     ],
-    "icon": "GameAnalytics.png",
+    "icon": "GameAnalytics.svg",
     "scriptSrc": [
       "GameAnalytics(?:\\.min)?\\.js"
     ],
@@ -524,7 +524,7 @@
     "html": [
       "<div[^>]+class=[\"']wp-block-atomic-blocks-*"
     ],
-    "icon": "genesis-blocks.png",
+    "icon": "genesis-blocks.svg",
     "requires": [
       "WordPress"
     ],
@@ -779,7 +779,7 @@
     "cats": [
       36
     ],
-    "icon": "GeoEdge.png",
+    "icon": "GeoEdge.svg",
     "js": {
       "geoedgeApi": ""
     },
@@ -878,7 +878,7 @@
     "cats": [
       13
     ],
-    "icon": "Get Satisfaction.png",
+    "icon": "Get Satisfaction.svg",
     "js": {
       "GSFN": ""
     },
@@ -1030,7 +1030,7 @@
     "dom": [
       "link[href*='.getmeashop.com']"
     ],
-    "icon": "GetMeAShop.png",
+    "icon": "GetMeAShop.svg",
     "js": {
       "gmas_base_url": "'\\.getmeashop\\.com",
       "search_api_base_uri": "search\\.getmeashop\\.com"
@@ -1173,7 +1173,7 @@
       10
     ],
     "description": "GetSocial is a social analytics and publishing platform.",
-    "icon": "GetSocial.png",
+    "icon": "GetSocial.svg",
     "js": {
       "GETSOCIAL_VERSION": "(.+)\\;version:\\1"
     },
@@ -1209,7 +1209,7 @@
     "cats": [
       72
     ],
-    "icon": "gettimely.png",
+    "icon": "gettimely.svg",
     "scriptSrc": [
       "\\.gettimely\\.com/widget"
     ],
@@ -1793,7 +1793,7 @@
     "headers": {
       "Server": "GlassFish(?: Server)?(?: Open Source Edition)?(?: ?/?([\\d.]+))?\\;version:\\1"
     },
-    "icon": "GlassFish.png",
+    "icon": "GlassFish.svg",
     "implies": [
       "Java"
     ],
@@ -1976,7 +1976,7 @@
       106
     ],
     "description": "GlobalShopex offers a logistics ecommerce solution easy to integrate, which helps online businesses to sell in over 200 countries.",
-    "icon": "GlobalShopex.png",
+    "icon": "GlobalShopex.svg",
     "js": {
       "GSXMiniCheckout": "",
       "GSXPreviewCheckout": ""
@@ -2349,7 +2349,7 @@
     "headers": {
       "Server": "GoAhead"
     },
-    "icon": "GoAhead.png",
+    "icon": "GoAhead.svg",
     "website": "https://embedthis.com/products/goahead/index.html"
   },
   "GoAnywhere": {
@@ -2466,7 +2466,7 @@
     "dom": [
       "a[href*='secure.gocertify.me']"
     ],
-    "icon": "GoCertify.png",
+    "icon": "GoCertify.svg",
     "pricing": [
       "poa",
       "payg"
@@ -3066,7 +3066,7 @@
       25
     ],
     "description": "Google Charts is an interactive web service that creates graphical charts from user-supplied information.",
-    "icon": "Google Charts.png",
+    "icon": "Google Charts.svg",
     "js": {
       "__googleVisualizationAbstractRendererElementsCount__": "",
       "__gvizguard__": ""
@@ -3244,7 +3244,7 @@
     "headers": {
       "Content-Security-Policy": "(?:lookerstudio|datastudio)\\.google\\.com"
     },
-    "icon": "Google Looker Studio.png",
+    "icon": "Google Looker Studio.svg",
     "website": "https://cloud.google.com/looker-studio"
   },
   "Google Maps": {
@@ -3588,7 +3588,7 @@
     "cats": [
       10
     ],
-    "icon": "GoStats.png",
+    "icon": "GoStats.svg",
     "js": {
       "_goStatsRun": "",
       "_go_track_src": "",
@@ -3758,7 +3758,7 @@
       87
     ],
     "description": "GPT AI Power is a WordPress plugin that offers a comprehensive AI package.",
-    "icon": "GPT AI Power.png",
+    "icon": "GPT AI Power.svg",
     "pricing": [
       "freemium",
       "low",
@@ -3840,7 +3840,7 @@
     "cookies": {
       "graffitibot": ""
     },
-    "icon": "Graffiti CMS.png",
+    "icon": "Graffiti CMS.svg",
     "implies": [
       "Microsoft ASP.NET"
     ],
@@ -3944,7 +3944,7 @@
       80
     ],
     "description": "Graphene is a WordPress theme created by Graphene Themes.",
-    "icon": "Graphene Themes.png",
+    "icon": "Graphene Themes.svg",
     "js": {
       "grapheneGetInfScrollBtnLbl": "",
       "grapheneJS.templateUrl": ""
@@ -4201,7 +4201,7 @@
     "html": [
       "<img[^>]+/dsresource\\?objectid="
     ],
-    "icon": "Green Valley CMS.png",
+    "icon": "Green Valley CMS.svg",
     "implies": [
       "Apache Tomcat"
     ],
@@ -4806,7 +4806,7 @@
     "headers": {
       "platform": "^GuideIT$"
     },
-    "icon": "GuideIT.png",
+    "icon": "GuideIT.svg",
     "pricing": [
       "mid",
       "recurring"
@@ -4852,7 +4852,7 @@
       92
     ],
     "description": "Gumlet is a solution to optimize images.",
-    "icon": "Gumlet.png",
+    "icon": "Gumlet.svg",
     "js": {
       "gumlet": ""
     },
@@ -4918,7 +4918,7 @@
     "headers": {
       "Server": "gunicorn(?:/([\\d.]+))?\\;version:\\1"
     },
-    "icon": "gunicorn.png",
+    "icon": "gunicorn.svg",
     "implies": [
       "Python"
     ],
@@ -4947,7 +4947,7 @@
         "\\.guru\\.net\\.uk"
       ]
     },
-    "icon": "GURU.png",
+    "icon": "GURU.svg",
     "website": "https://www.guru.co.uk"
   },
   "Gurucan": {
@@ -4979,7 +4979,7 @@
         }
       }
     },
-    "icon": "Gutenberg.png",
+    "icon": "Gutenberg.svg",
     "oss": true,
     "requires": [
       "WordPress"

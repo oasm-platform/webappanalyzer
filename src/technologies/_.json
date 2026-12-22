@@ -6,7 +6,7 @@
     "html": [
       "<a [^>]*id=\"TTE[^\"]"
     ],
-    "icon": "10to8.png",
+    "icon": "10to8.svg",
     "website": "https://10to8.com/",
     "xhr": [
       "10to8\\.com"
@@ -89,7 +89,7 @@
       67
     ],
     "description": "2B Advice provides a plug-in to manage GDPR cookie consent.",
-    "icon": "2badvice.png",
+    "icon": "2badvice.svg",
     "js": {
       "BBCookieControler": ""
     },
@@ -123,7 +123,7 @@
     "dom": [
       "section[class*='player30nama']"
     ],
-    "icon": "30namaPlayer.png",
+    "icon": "30namaPlayer-png.svg",
     "website": "https://30nama.com/"
   },
   "321 CMS": {
@@ -186,7 +186,7 @@
     "cats": [
       14
     ],
-    "icon": "3Q.png",
+    "icon": "3Q.svg",
     "scripts": [
       "3qsdn\\.com"
     ],
@@ -277,7 +277,7 @@
     "cats": [
       36
     ],
-    "icon": "4wmarketplace.png",
+    "icon": "4wmarketplace.svg",
     "scripts": [
       "cdn\\.feed\\.4wnet\\.com"
     ],
@@ -288,7 +288,7 @@
       10
     ],
     "description": "51.LA is a Chinese based website visitor counter.",
-    "icon": "51.LA.png",
+    "icon": "51.LA.svg",
     "js": {
       "LA.config.ck": ""
     },
@@ -507,7 +507,7 @@
       59
     ],
     "description": "_hyperscript is a scripting language for adding interactivity to the front-end.",
-    "icon": "_hyperscript.png",
+    "icon": "_hyperscript.svg",
     "js": {
       "_hyperscript": ""
     },
@@ -521,7 +521,7 @@
     "cats": [
       36
     ],
-    "icon": "related.png",
+    "icon": "related.svg",
     "scripts": [
       "//related\\.hu"
     ],

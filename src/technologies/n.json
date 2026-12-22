@@ -142,7 +142,7 @@
       68
     ],
     "description": "NagishLi is a free accessibility plugin from Localize*, created to provide an equal oppurtunity for webmasters to make their website accessible and make the internet more accessible for people with disability.",
-    "icon": "NagishLi.png",
+    "icon": "NagishLi.svg",
     "js": {
       "$NagishLi": "",
       "initNagishLi": "",
@@ -179,7 +179,7 @@
       32
     ],
     "description": "Najva is a retention marketing solution that offers push notification and email marketing.",
-    "icon": "Najva.png",
+    "icon": "Najva.svg",
     "js": {
       "Najva.identifyEmailSubscriber": ""
     },
@@ -218,7 +218,7 @@
     "dom": [
       "span.item > a[href*='//namelessmc.com']"
     ],
-    "icon": "NamelessMC.png",
+    "icon": "NamelessMC.svg",
     "implies": [
       "PHP",
       "Laravel",
@@ -249,7 +249,7 @@
       71
     ],
     "description": "Narrativ is a subscription technology platform for brands to acquire new customers through trusted creators.",
-    "icon": "Narrativ.png",
+    "icon": "Narrativ.svg",
     "scriptSrc": [
       "static\\.narrativ\\.com/"
     ],
@@ -321,7 +321,7 @@
     "dom": [
       "link[href*='.postrelease.com/'], img[src*='.postrelease.com/']"
     ],
-    "icon": "Nativo.png",
+    "icon": "Nativo.svg",
     "js": {
       "ntvConfig": ""
     },
@@ -506,7 +506,7 @@
       100
     ],
     "description": "Neat A/B Testing is a Shopify app built by NeatShift.",
-    "icon": "Neat.png",
+    "icon": "Neat.svg",
     "implies": [
       "Shopify"
     ],
@@ -772,7 +772,7 @@
     "headers": {
       "x-nestify-cache": ""
     },
-    "icon": "Nestify.png",
+    "icon": "Nestify.svg",
     "pricing": [
       "recurring",
       "payg"
@@ -996,7 +996,7 @@
       "<div[^>]+id=\"snippet-",
       "<input[^>]+id=\"frm-"
     ],
-    "icon": "Nette Framework.png",
+    "icon": "Nette Framework.svg",
     "implies": [
       "PHP"
     ],
@@ -1120,7 +1120,7 @@
     "dom": [
       "a.imprint[href*='newspack.pub']"
     ],
-    "icon": "NewspackLogo.png",
+    "icon": "NewspackLogo.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -1135,7 +1135,7 @@
     "headers": {
       "host-header": "Newspack"
     },
-    "icon": "NewspackLogo.png",
+    "icon": "NewspackLogo.svg",
     "implies": [
       "Newspack"
     ],
@@ -1150,7 +1150,7 @@
       19
     ],
     "description": "NewStore is the only integrated platform offering omnichannel solutions for stores and consumers.",
-    "icon": "NewStore.png",
+    "icon": "NewStore.svg",
     "js": {
       "highstreetBanner.config": ""
     },
@@ -1190,7 +1190,7 @@
     "headers": {
       "x-hostname": "nxcli\\.net$"
     },
-    "icon": "nexcess.png",
+    "icon": "nexcess.svg",
     "website": "https://www.nexcess.net"
   },
   "Nexive": {
@@ -1343,7 +1343,7 @@
       "__Secure-next-auth.callback-url": ""
     },
     "description": "NextAuth.js is a complete open-source authentication solution for Next.js applications.",
-    "icon": "Next-Auth.png",
+    "icon": "Next-Auth.svg",
     "oss": true,
     "requires": [
       "Next.js"
@@ -1380,7 +1380,7 @@
       36
     ],
     "description": "Nextdoor Ads is an easy-to-use expansion of Nextdoor’s proprietary self-serve campaign management platform, designed to help small and medium-sized businesses (SMBs) advertise on Nextdoor.",
-    "icon": "Nextdoor Ads.png",
+    "icon": "Nextdoor Ads.svg",
     "scriptSrc": [
       "ads\\.nextdoor\\.com/"
     ],
@@ -1396,7 +1396,7 @@
     "html": [
       "<!-- <meta name=\"NextGEN\" version=\"([\\d.]+)\" /> -->\\;version:\\1"
     ],
-    "icon": "NextGEN Gallery.png",
+    "icon": "NextGEN Gallery.svg",
     "js": {
       "nextgen_lightbox_settings.static_path": "/wp-content/plugins/nextgen-gallery/"
     },
@@ -1481,7 +1481,7 @@
     ],
     "cpe": "cpe:2.3:a:nexusphp:nexusphp:*:*:*:*:*:*:*:*",
     "description": "NexusPHP is an open-sourced private tracker script written in PHP.",
-    "icon": "NexusPHP.png",
+    "icon": "NexusPHP.svg",
     "implies": [
       "PHP",
       "MySQL",
@@ -1501,7 +1501,7 @@
     "headers": {
       "Server": "^Nexuspipe.com"
     },
-    "icon": "NexusPIPE.png",
+    "icon": "NexusPIPE.svg",
     "website": "https://nexuspipe.com"
   },
   "Nexxt": {
@@ -1612,7 +1612,7 @@
     "dom": [
       "link[href*='nicepage.css']"
     ],
-    "icon": "Nicepage.png",
+    "icon": "Nicepage.svg",
     "js": {
       "_npAccordionInit": "",
       "_npDialogsInit": ""
@@ -1667,7 +1667,7 @@
       84
     ],
     "description": "Nift is a marketing program for pools of local businesses. Businesses give Nift gift cards to thank and reward their customers for taking actions, like signing up for a newsletter, referring a friend, or making a purchase.",
-    "icon": "Nift.png",
+    "icon": "Nift.svg",
     "js": {
       "NiftAnalytics": "",
       "NiftJS": ""
@@ -1857,7 +1857,7 @@
       32
     ],
     "description": "Noddus offers brands and agencies access to an advanced proprietary content marketing platform automating content production, distribution and analytics.",
-    "icon": "Noddus.png",
+    "icon": "Noddus.svg",
     "pricing": [
       "poa"
     ],
@@ -2113,7 +2113,7 @@
     "dom": [
       "a[href*='.nop-station.com/']"
     ],
-    "icon": "nopStation.png",
+    "icon": "nopStation.svg",
     "implies": [
       "Microsoft ASP.NET"
     ],
@@ -2220,7 +2220,7 @@
     "headers": {
       "X-Powered-By": "Norse Env"
     },
-    "icon": "NorseEnv.png",
+    "icon": "NorseEnv.svg",
     "meta": {
       "generator": "Norse Env"
     },
@@ -2341,7 +2341,7 @@
       92
     ],
     "description": "Nostra is a web performance optimisation solution.",
-    "icon": "Nostra.png",
+    "icon": "Nostra.svg",
     "js": {
       "Nostra": "",
       "NostraEventManager": ""
@@ -2661,7 +2661,7 @@
       1
     ],
     "description": "NukeViet CMS is a Vietnamese content management system.",
-    "icon": "Nukeviet CMS.png",
+    "icon": "Nukeviet CMS.svg",
     "js": {
       "nv_DigitalClock": "\\;confidence:50",
       "nv_is_change_act_confirm": "\\;confidence:50"
@@ -2678,7 +2678,7 @@
       29
     ],
     "description": "Nuqlium is an integrated cloud-based online merchandising platform.",
-    "icon": "Nuqlium.png",
+    "icon": "Nuqlium.svg",
     "js": {
       "nuqliumObject": ""
     },
@@ -2797,7 +2797,7 @@
     "html": [
       "<link[^>]* href=[^>]+nv\\.d3(?:\\.min)?\\.css"
     ],
-    "icon": "NVD3.png",
+    "icon": "NVD3.svg",
     "implies": [
       "D3"
     ],

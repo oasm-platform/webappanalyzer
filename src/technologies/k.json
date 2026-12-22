@@ -732,7 +732,7 @@
       95
     ],
     "description": "keep. archeevo is an archival management software that aims to support all the functional areas of an archival institution, covering activities ranging from archival description to employee performance assessment.",
-    "icon": "keep. archeevo.png",
+    "icon": "keep. archeevo.svg",
     "js": {
       "ArcheevoSnippets.mostviewedDocumentsURL": "",
       "embedArcheevoBasicSearch": ""
@@ -878,7 +878,7 @@
       98
     ],
     "description": "Keptify helps ecommerce sites of any size to increase sales and conversion rates by providing visitors with a personalised shopping experience.",
-    "icon": "Keptify.png",
+    "icon": "Keptify.svg",
     "js": {
       "KEPTIFY_BASE_URL": "",
       "_keptify.version": "^([\\d\\.]+)$\\;version:\\1"
@@ -1282,7 +1282,7 @@
     "cats": [
       25
     ],
-    "icon": "KineticJS.png",
+    "icon": "KineticJS.svg",
     "js": {
       "Kinetic": "",
       "Kinetic.version": "^(.+)$\\;version:\\1"
@@ -1320,7 +1320,7 @@
     "dom": [
       "iframe[src*='.kintoneapp.com/'], a[href*='.kintoneapp.com/'][target='_blank']"
     ],
-    "icon": "Kintone.png",
+    "icon": "Kintone.svg",
     "js": {
       "kintoneappHost": ""
     },
@@ -1387,7 +1387,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/kirki/']"
     ],
-    "icon": "Kirki Customizer Framework.png",
+    "icon": "Kirki Customizer Framework.svg",
     "pricing": [
       "freemium",
       "poa"
@@ -1404,7 +1404,7 @@
     "cats": [
       10
     ],
-    "icon": "KISSmetrics.png",
+    "icon": "KISSmetrics.svg",
     "js": {
       "KM_COOKIE_DOMAIN": ""
     },
@@ -2133,7 +2133,7 @@
     "headers": {
       "X-Powered-By": "^koa$"
     },
-    "icon": "Koa.png",
+    "icon": "Koa.svg",
     "implies": [
       "Node.js"
     ],
@@ -2281,7 +2281,7 @@
       12
     ],
     "description": "Koishi.js is a cross-platform chatbot framework.",
-    "icon": "Koishi.js.png",
+    "icon": "Koishi.js.svg",
     "implies": [
       "TypeScript"
     ],
@@ -2353,7 +2353,7 @@
     "cats": [
       1
     ],
-    "icon": "Komodo CMS.png",
+    "icon": "Komodo CMS.svg",
     "implies": [
       "PHP"
     ],
@@ -2493,7 +2493,7 @@
     "html": [
       "<!--[^K>-]+Koobi ([a-z\\d.]+)\\;version:\\1"
     ],
-    "icon": "Koobi.png",
+    "icon": "Koobi.svg",
     "meta": {
       "generator": "Koobi"
     },

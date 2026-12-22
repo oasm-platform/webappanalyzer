@@ -7,7 +7,7 @@
     "dom": [
       "img[src*='.i-mobile.co.jp/']"
     ],
-    "icon": "i-mobile.png",
+    "icon": "i-mobile.svg",
     "pricing": [
       "payg"
     ],
@@ -34,7 +34,7 @@
       9
     ],
     "description": "i-MSCP (internet Multi Server Control Panel) is a software for shared hosting environments management on Linux servers.",
-    "icon": "i-MSCP.png",
+    "icon": "i-MSCP.svg",
     "meta": {
       "application-name": "^i-MSCP$"
     },
@@ -159,7 +159,7 @@
       "X-Backside-Transport": "",
       "X-Global-Transaction-ID": ""
     },
-    "icon": "DataPower.png",
+    "icon": "DataPower.svg",
     "website": "https://www.ibm.com/products/datapower-gateway"
   },
   "IBM HTTP Server": {
@@ -217,7 +217,7 @@
       "link[href*='/_content/Iceshrimp.Assets.']",
       "link[href*='Iceshrimp.Backend.'][href$='.styles.css']"
     ],
-    "icon": "Iceshrimp.NET.png",
+    "icon": "Iceshrimp.NET.svg",
     "oss": true,
     "website": "https://iceshrimp.net"
   },
@@ -387,7 +387,7 @@
       36
     ],
     "description": "Ideal Media is a content-recommendation advertising network (MGID family); publishers embed a site loader script from jsc.idealmedia.io.",
-    "icon": "Ideal Media.png",
+    "icon": "Ideal Media.svg",
     "scriptSrc": [
       "jsc\\.idealmedia\\.io/"
     ],
@@ -471,7 +471,7 @@
     "dom": [
       "div[id*='idosell_logo'] > a[href*='www.idosell.com']"
     ],
-    "icon": "idosellshop.png",
+    "icon": "idosellshop.svg",
     "js": {
       "IAI_Ajax": ""
     },
@@ -496,7 +496,7 @@
     "cookies": {
       "iexexchanger_session": ""
     },
-    "icon": "iEXExchanger.png",
+    "icon": "iEXExchanger.svg",
     "implies": [
       "PHP",
       "Apache HTTP Server",
@@ -691,7 +691,7 @@
       "<link rel=\"alternate\" type=\"application/x-wiki\" title=\"Edit this page\" href=\"[^\"]*/ikiwiki\\.cgi",
       "<a href=\"/(?:cgi-bin/)?ikiwiki\\.cgi\\?do="
     ],
-    "icon": "ikiwiki.png",
+    "icon": "ikiwiki.svg",
     "website": "https://ikiwiki.info"
   },
   "Ilias": {
@@ -889,7 +889,7 @@
       52
     ],
     "description": "Imber is an all-in-one marketing automation platform built for customer support (live chat), sales, and marketing.",
-    "icon": "Imber.png",
+    "icon": "Imber.svg",
     "js": {
       "$imber.getVisitor": "",
       "IMBER_ID": "",
@@ -1273,7 +1273,7 @@
     "headers": {
       "X-CDN": "Incapsula"
     },
-    "icon": "Incapsula.png",
+    "icon": "Incapsula.svg",
     "website": "https://www.incapsula.com"
   },
   "Incident.io": {
@@ -1369,7 +1369,7 @@
       94
     ],
     "description": "Indi is a video social network where everyone - artists, brands, retailers, nonprofits, celebrities and individuals - can connect with fans and supporters to interact directly with your brand utilising exclusive Video Challenges and Video Threads tailor made by you.",
-    "icon": "Indi.png",
+    "icon": "Indi.svg",
     "js": {
       "indi.formatStats": "",
       "indiCountly.check_any_consent": "",
@@ -1567,7 +1567,7 @@
       36
     ],
     "description": "Infolinks is an online advertising platform for publishers and advertisers.",
-    "icon": "Infolinks.png",
+    "icon": "Infolinks.svg",
     "js": {
       "infolinks_pid": "",
       "infolinks_wsid": ""
@@ -1600,7 +1600,7 @@
     "cats": [
       10
     ],
-    "icon": "INFOnline.png",
+    "icon": "INFOnline.svg",
     "js": {
       "iam_data": "",
       "szmvars": ""
@@ -2132,7 +2132,7 @@
       "InstantCMS[logdate]": ""
     },
     "cpe": "cpe:2.3:a:instantcms:instantcms:*:*:*:*:*:*:*:*",
-    "icon": "InstantCMS.png",
+    "icon": "InstantCMS.svg",
     "implies": [
       "PHP"
     ],
@@ -2780,7 +2780,7 @@
     "cats": [
       79
     ],
-    "icon": "ip-api.png",
+    "icon": "ip-api.svg",
     "pricing": [
       "freemium",
       "low",
@@ -2886,7 +2886,7 @@
     "html": [
       "<link[^>]+ipb_[^>]+\\.css"
     ],
-    "icon": "IPB.png",
+    "icon": "IPB.svg",
     "implies": [
       "PHP",
       "MySQL"
@@ -2959,7 +2959,7 @@
       79
     ],
     "description": "ipgeolocation is an IP Geolocation API and Accurate IP Lookup Database.",
-    "icon": "ipgeolocation.png",
+    "icon": "ipgeolocation.svg",
     "pricing": [
       "freemium",
       "recurring",
@@ -2976,7 +2976,7 @@
       79
     ],
     "description": "ipify is a service which provide public IP address API, IP geolocation API, VPN and Proxy detection API products.",
-    "icon": "ipify.png",
+    "icon": "ipify.svg",
     "pricing": [
       "freemium",
       "payg",
@@ -3093,7 +3093,7 @@
       21
     ],
     "description": "IrisLMS comprehensive education management system, in order to support e-learning and provide suitable conditions for holding online and offline classes with all facilities.",
-    "icon": "IrisLMS.png",
+    "icon": "IrisLMS.svg",
     "pricing": [
       "poa"
     ],

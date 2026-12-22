@@ -59,7 +59,7 @@
     "html": [
       "HACKLE_SDK_KEY"
     ],
-    "icon": "Hackle.png",
+    "icon": "Hackle.svg",
     "js": {
       "HACKLE_PRELOAD_CLIENT": "",
       "Hackle": "",
@@ -248,7 +248,7 @@
       58
     ],
     "description": "Hansel is a B2B enterprise software that deploys real-time Nudges to drive feature adoption and address user drop-offs, at scale.",
-    "icon": "Hansel.png",
+    "icon": "Hansel.svg",
     "js": {
       "Hansel": "",
       "HanselPX": ""
@@ -297,7 +297,7 @@
       10
     ],
     "description": "Happierleads is a B2B visitor-identification and lead-generation platform that reveals the companies visiting a website.",
-    "icon": "Happierleads.png",
+    "icon": "Happierleads.svg",
     "js": {
       "Happierleads": "",
       "hlRunning": ""
@@ -600,7 +600,7 @@
     "cats": [
       27
     ],
-    "icon": "Haskell.png",
+    "icon": "Haskell.svg",
     "website": "https://wiki.haskell.org/Haskell"
   },
   "Hasura": {
@@ -652,7 +652,7 @@
         "hibp-verify="
       ]
     },
-    "icon": "Have I Been Pwned.png",
+    "icon": "Have I Been Pwned.svg",
     "saas": true,
     "website": "https://haveibeenpwned.com"
   },
@@ -799,7 +799,7 @@
     "html": [
       "<[^>]*data-headjs-load"
     ],
-    "icon": "HeadJS.png",
+    "icon": "HeadJS.svg",
     "js": {
       "head.browser.name": ""
     },
@@ -1302,7 +1302,7 @@
       103
     ],
     "description": "Hero is a virtual shopping platform for ecommerce and retail stores.",
-    "icon": "Hero.png",
+    "icon": "Hero.svg",
     "implies": [
       "Cart Functionality"
     ],
@@ -1498,7 +1498,7 @@
       100
     ],
     "description": "Free Shipping Bar is a Shopify app built by Hextom. Free Shipping Bar help promote free shipping with progressive messages to motivate customers to buy more.",
-    "icon": "Hextom.png",
+    "icon": "Hextom.svg",
     "implies": [
       "Shopify"
     ],
@@ -1518,7 +1518,7 @@
       100
     ],
     "description": "Ultimate Sales Boost by Hextom is an app designed to help you drive more sales by creating a sense of urgency, scarcity and trust.",
-    "icon": "Hextom.png",
+    "icon": "Hextom.svg",
     "implies": [
       "Shopify"
     ],
@@ -1625,7 +1625,7 @@
     "headers": {
       "X-Powered-By": "HHVM/?([\\d.]+)?\\;version:\\1"
     },
-    "icon": "HHVM.png",
+    "icon": "HHVM.svg",
     "implies": [
       "PHP\\;confidence:75"
     ],
@@ -1659,7 +1659,7 @@
     "headers": {
       "Server": "Hiawatha v([\\d.]+)\\;version:\\1"
     },
-    "icon": "Hiawatha.png",
+    "icon": "Hiawatha.svg",
     "oss": true,
     "website": "https://gitlab.com/hsleisink/hiawatha"
   },
@@ -1975,7 +1975,7 @@
         "text": "(HiSecOS-|HiOS-.+-)(\\d+\\.\\d+\\.\\d+)\\;version:\\2"
       }
     },
-    "icon": "hirschmann_OS.png",
+    "icon": "hirschmann_OS.svg",
     "requires": [
       "Java",
       "Google Web Toolkit"
@@ -2247,7 +2247,7 @@
       51
     ],
     "description": "Homestead is a website builder.",
-    "icon": "Homestead.png",
+    "icon": "Homestead.svg",
     "meta": {
       "generator": "^Homestead SiteBuilder$"
     },
@@ -2307,7 +2307,7 @@
       91
     ],
     "description": "hoolah is Asia's omni-channel buy now pay later platform.",
-    "icon": "hoolah.png",
+    "icon": "hoolah.svg",
     "js": {
       "hoolah": ""
     },
@@ -2440,7 +2440,7 @@
         "ns\\d+\\.ukraine\\.com\\.ua"
       ]
     },
-    "icon": "Hosting Ukraine.png",
+    "icon": "Hosting Ukraine.svg",
     "pricing": [
       "low",
       "recurring"
@@ -2515,7 +2515,7 @@
         "\\.hostiq\\.ua"
       ]
     },
-    "icon": "Hostiq.png",
+    "icon": "Hostiq.svg",
     "pricing": [
       "low",
       "recurring"
@@ -2580,7 +2580,7 @@
     "cookies": {
       "hotaru_mobile": ""
     },
-    "icon": "Hotaru CMS.png",
+    "icon": "Hotaru CMS.svg",
     "implies": [
       "PHP"
     ],
@@ -2804,7 +2804,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/ht-mega-for-elementor/']"
     ],
-    "icon": "HT Mega.png",
+    "icon": "HT Mega.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -3446,7 +3446,7 @@
     "dom": [
       "link[href*='/wp-content/uploads/hurrytimer/'], #hurrytimer, #hurrytimer-css"
     ],
-    "icon": "HurryTimer.png",
+    "icon": "HurryTimer.svg",
     "js": {
       "hurrytimer_ajax_object": ""
     },
@@ -3610,7 +3610,7 @@
         "\\.hypernode\\.com"
       ]
     },
-    "icon": "Hypernode.png",
+    "icon": "Hypernode.svg",
     "website": "https://www.hypernode.com"
   },
   "Hyperspeed": {
@@ -3643,7 +3643,7 @@
       100
     ],
     "description": "Hypervisual Page Builder is a page builder for Shopify.",
-    "icon": "Hypervisual.png",
+    "icon": "Hypervisual.svg",
     "js": {
       "hypervisualPreflight": ""
     },
@@ -3672,7 +3672,7 @@
         }
       }
     },
-    "icon": "Hypestyle CSS.png",
+    "icon": "Hypestyle CSS.svg",
     "implies": [
       "Sass"
     ],

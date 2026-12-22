@@ -96,7 +96,7 @@
       100
     ],
     "description": "Tabarnapp is a platform for Shopify apps and themes.",
-    "icon": "Tabarnapp.png",
+    "icon": "Tabarnapp.svg",
     "js": {
       "tabarnapp_loaded_ad": ""
     },
@@ -445,7 +445,7 @@
       "<!-- Server Side Tracking by Taggrs\\.io",
       "<!-- Server Side Tagging by Taggrs\\.io"
     ],
-    "icon": "Taggrs.io.png",
+    "icon": "Taggrs.io.svg",
     "website": "https://taggrs.io"
   },
   "Tagnology": {
@@ -468,7 +468,7 @@
       42
     ],
     "description": "TagPro is software that updates and allows you to manage tags within websites, identifying various types of variables to optimise loads for advertising.",
-    "icon": "TagPro.png",
+    "icon": "TagPro.svg",
     "js": {
       "initAdproTags": ""
     },
@@ -781,7 +781,7 @@
       10
     ],
     "description": "Tallentor is a subscription-based software website analytics, heatmap, channel chat intergration.",
-    "icon": "Tallentor.png",
+    "icon": "Tallentor.svg",
     "pricing": [
       "low",
       "recurring"
@@ -800,7 +800,7 @@
       "tallentor_widget": ""
     },
     "description": "Tallentor is a subscription-based software website analytics, heatmap, channel chat intergration.",
-    "icon": "Tallentor.png",
+    "icon": "Tallentor.svg",
     "pricing": [
       "low",
       "recurring"
@@ -1087,7 +1087,7 @@
       76
     ],
     "description": "Target2Sell is a personalisation solution for ecommerce sites.",
-    "icon": "Target2Sell.png",
+    "icon": "Target2Sell.svg",
     "scriptSrc": [
       "static\\.target2sell\\.com"
     ],
@@ -1197,7 +1197,7 @@
     "dom": [
       "iframe[src*='tave.com']"
     ],
-    "icon": "Tave.png",
+    "icon": "Tave.svg",
     "website": "https://tave.com"
   },
   "Tawk.to": {
@@ -1317,7 +1317,7 @@
     "dom": [
       "[id='teachworks-booking-button']"
     ],
-    "icon": "teachworks.png",
+    "icon": "teachworks.svg",
     "website": "https://teachworks.com"
   },
   "Teads": {
@@ -1678,7 +1678,7 @@
     "cats": [
       1
     ],
-    "icon": "Telescope.png",
+    "icon": "Telescope.svg",
     "implies": [
       "Meteor",
       "React"
@@ -1704,7 +1704,7 @@
     "cats": [
       10
     ],
-    "icon": "tajs.png",
+    "icon": "tajs.svg",
     "scriptSrc": [
       "tajs\\.qq\\.com/stats"
     ],
@@ -1744,7 +1744,7 @@
       9,
       16
     ],
-    "icon": "TencentWaterproofWall.png",
+    "icon": "TencentWaterproofWall.svg",
     "scriptSrc": [
       "/TCaptcha\\.js",
       "captcha\\.qq\\.com/.*"
@@ -1812,7 +1812,7 @@
     "headers": {
       "Server": "Tengine"
     },
-    "icon": "Tengine.png",
+    "icon": "Tengine.svg",
     "website": "https://tengine.taobao.org"
   },
   "TerMed": {
@@ -2147,7 +2147,7 @@
       51
     ],
     "description": "The Church Co is a church-focused website development platform that provides tools and features specifically designed to support the growth and online presence of churches and religious organisations.",
-    "icon": "The Church Co.png",
+    "icon": "The Church Co.svg",
     "meta": {
       "generator": "^THECHURCHCO\\s([\\d\\.]+)$\\;version:\\1"
     },
@@ -2311,7 +2311,7 @@
       36
     ],
     "description": "THEADX is a Turkish advertising network and ad exchange that serves ad tags and tracking pixels via theadx.com.",
-    "icon": "THEADX.png",
+    "icon": "THEADX.svg",
     "scriptSrc": [
       "app\\.theadx\\.com/"
     ],
@@ -2555,7 +2555,7 @@
       80
     ],
     "description": "Agama is a free multi-purpose WordPress theme by Theme Vision.",
-    "icon": "Theme Vision.png",
+    "icon": "Theme Vision.svg",
     "js": {
       "agama": "",
       "agama_pro": ""
@@ -2604,7 +2604,7 @@
     "excludes": [
       "Themeansar Newsup"
     ],
-    "icon": "Themeansar.png",
+    "icon": "Themeansar.svg",
     "pricing": [
       "freemium",
       "onetime"
@@ -2619,7 +2619,7 @@
       80
     ],
     "description": "Themeansar Newsup is a fast, clean, modern-looking responsive news magazine WordPress theme.",
-    "icon": "Themeansar.png",
+    "icon": "Themeansar.svg",
     "pricing": [
       "freemium",
       "onetime"
@@ -3006,7 +3006,7 @@
     "html": [
       "<div[^>]+class=[\"']themify_builder_*"
     ],
-    "icon": "themify-builder.png",
+    "icon": "themify-builder.svg",
     "requires": [
       "WordPress"
     ],
@@ -3330,7 +3330,7 @@
     "headers": {
       "X-Powered-By": "ThinkPHP"
     },
-    "icon": "ThinkPHP.png",
+    "icon": "ThinkPHP.svg",
     "implies": [
       "PHP"
     ],
@@ -3452,7 +3452,7 @@
     "cats": [
       105
     ],
-    "icon": "Threedium.png",
+    "icon": "Threedium.svg",
     "scripts": [
       "unlimited3d\\.com"
     ],
@@ -3707,7 +3707,7 @@
     "headers": {
       "Server": "\\bthttpd(?:/([\\d.]+))?\\;version:\\1"
     },
-    "icon": "thttpd.png",
+    "icon": "thttpd.svg",
     "website": "https://acme.com/software/thttpd"
   },
   "Ticimax": {
@@ -3812,7 +3812,7 @@
     "html": [
       "<link[^>]*tictail\\.com"
     ],
-    "icon": "tictail.png",
+    "icon": "tictail.svg",
     "website": "https://tictail.com"
   },
   "TiddlyWiki": {
@@ -4116,7 +4116,7 @@
     "cats": [
       25
     ],
-    "icon": "Timeplot.png",
+    "icon": "Timeplot.svg",
     "js": {
       "Timeplot": ""
     },
@@ -4415,7 +4415,7 @@
     "cats": [
       36
     ],
-    "icon": "Titan.png",
+    "icon": "Titan.svg",
     "js": {
       "titan": "",
       "titanEnabled": ""
@@ -4521,7 +4521,7 @@
       12
     ],
     "description": "toastr is a Javascript library for non-blocking notifications. The goal is to create a simple core library that can be customized and extended.",
-    "icon": "toastr.png",
+    "icon": "toastr.svg",
     "js": {
       "toastr.version": "(.*)\\;version:\\1"
     },
@@ -4709,7 +4709,7 @@
       6
     ],
     "cpe": "cpe:2.3:a:tomatocart:tomatocart:*:*:*:*:*:*:*:*",
-    "icon": "TomatoCart.png",
+    "icon": "TomatoCart.svg",
     "js": {
       "AjaxShoppingCart": ""
     },
@@ -4945,7 +4945,7 @@
     "headers": {
       "Server": "TornadoServer(?:/([\\d.]+))?\\;version:\\1"
     },
-    "icon": "TornadoServer.png",
+    "icon": "TornadoServer.svg",
     "website": "https://tornadoweb.org"
   },
   "Tossdown": {
@@ -5066,7 +5066,7 @@
     "headers": {
       "x-tncms": ""
     },
-    "icon": "townnews.png",
+    "icon": "townnews.svg",
     "js": {
       "TNCMS": "",
       "TNStats_Tracker": "",
@@ -5376,7 +5376,7 @@
     "cats": [
       36
     ],
-    "icon": "Traffective.png",
+    "icon": "Traffective.svg",
     "js": {
       "traffectiveLib": ""
     },
@@ -5428,7 +5428,7 @@
       "iframe[src*='.trafft.com']",
       "a[href*='.trafft.com']"
     ],
-    "icon": "Trafft.png",
+    "icon": "Trafft.svg",
     "website": "https://trafft.com"
   },
   "Trak": {
@@ -6258,7 +6258,7 @@
       "trustedsite_tm_float_seen": ""
     },
     "description": "TrustedSite (formerly McAfee SECURE) is a website security certification and trustmark service that displays trust seals on certified sites.",
-    "icon": "TrustedSite.png",
+    "icon": "TrustedSite.svg",
     "js": {
       "TrustedSite": "",
       "TrustedSiteInline": ""
@@ -6425,7 +6425,7 @@
       90
     ],
     "description": "Trustvox collects reviews from customers who purchased ecommerce products and publishes them on product pages with Sincerity Seals.",
-    "icon": "Trustvox.png",
+    "icon": "Trustvox.svg",
     "js": {
       "TrustvoxCertificateWidget": "",
       "TrustvoxRatesWidget": "",
@@ -6477,7 +6477,7 @@
     "cats": [
       36
     ],
-    "icon": "truvid.png",
+    "icon": "truvid.svg",
     "js": {
       "trvpbjsChunk": ""
     },
@@ -6710,7 +6710,7 @@
         "\\.turhost\\.com"
       ]
     },
-    "icon": "Turhost.png",
+    "icon": "Turhost.svg",
     "website": "https://www.turhost.com"
   },
   "TuriTop": {
@@ -6759,7 +6759,7 @@
       "iframe[src*='.tutorbird.com']",
       "a[href*='.tutorbird.com']"
     ],
-    "icon": "Tutorbird.png",
+    "icon": "Tutorbird.svg",
     "website": "https://tutorbird.com"
   },
   "TutorCruncher": {
@@ -6787,7 +6787,7 @@
     "dom": [
       "link[href*='.tvsquared.com']"
     ],
-    "icon": "TVSquared.png",
+    "icon": "TVSquared.svg",
     "js": {
       "TV2Track": "",
       "_tvq": ""
@@ -7222,7 +7222,7 @@
     "headers": {
       "X-Powered-CMS": "Twilight CMS"
     },
-    "icon": "Twilight CMS.png",
+    "icon": "Twilight CMS.svg",
     "website": "https://www.twilightcms.com"
   },
   "Twilio": {
@@ -7273,7 +7273,7 @@
     "headers": {
       "Server": "TwistedWeb(?:/([\\d.]+))?\\;version:\\1"
     },
-    "icon": "TwistedWeb.png",
+    "icon": "TwistedWeb.svg",
     "oss": true,
     "website": "https://twistedmatrix.com/trac/wiki/TwistedWeb"
   },
@@ -7284,7 +7284,7 @@
     "headers": {
       "X-Powered-By": "TwistPHP"
     },
-    "icon": "TwistPHP.png",
+    "icon": "TwistPHP.svg",
     "implies": [
       "PHP"
     ],
@@ -7383,7 +7383,7 @@
     "cats": [
       59
     ],
-    "icon": "Twitter typeahead.js.png",
+    "icon": "Twitter typeahead.js.svg",
     "implies": [
       "jQuery"
     ],
@@ -7528,7 +7528,7 @@
     "html": [
       "<link [^>]*href=\"[^\"]+use\\.typekit\\.(?:net|com)"
     ],
-    "icon": "Typekit.png",
+    "icon": "Typekit.svg",
     "js": {
       "Typekit.config.js": "^(.+)$\\;version:\\1"
     },

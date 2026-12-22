@@ -15,7 +15,7 @@
       100
     ],
     "description": "Obsidian Incentivize is designed to increase your average order size through in-cart upsells, cross sells and personalised product recommendations.",
-    "icon": "Obsidian.png",
+    "icon": "Obsidian.svg",
     "js": {
       "Obsidian.IncentiveApi": ""
     },
@@ -132,7 +132,7 @@
         }
       }
     },
-    "icon": "OceanWP.png",
+    "icon": "OceanWP.svg",
     "pricing": [
       "low",
       "recurring"
@@ -191,7 +191,7 @@
     "html": [
       "<!--[^>]+ocStore(?:\\s([\\d\\.a-z]+))?\\;version:\\1"
     ],
-    "icon": "ocStore.png",
+    "icon": "ocStore.svg",
     "implies": [
       "OpenCart"
     ],
@@ -291,7 +291,7 @@
     "html": [
       "Powered by <a href=\"http://octopress\\.org\">"
     ],
-    "icon": "octopress.png",
+    "icon": "octopress.svg",
     "implies": [
       "Jekyll"
     ],
@@ -326,7 +326,7 @@
       105
     ],
     "description": "Ocuco is now offering its customers FittingBox's FitMix, a virtual frame try-on tool.",
-    "icon": "Ocuco.png",
+    "icon": "Ocuco.svg",
     "js": {
       "FitMix.WIDGET_BASE_URL": "static\\.fittingbox\\.com"
     },
@@ -463,7 +463,7 @@
       36
     ],
     "description": "Offerista is a retail-marketing network; publisher pages embed its brochure widgets served from marktjagd.com and offerista.com.",
-    "icon": "Offerista.png",
+    "icon": "Offerista.svg",
     "website": "https://www.offerista.com",
     "xhr": [
       "(?:offerista\\.com|marktjagd\\.(?:com|de))"
@@ -1184,7 +1184,7 @@
       87
     ],
     "description": "Social Locker locks your most valuable site content behind a set of social buttons until the visitor likes, shares, +1s or tweets your page.",
-    "icon": "OnePress Social Locker.png",
+    "icon": "OnePress Social Locker.svg",
     "js": {
       "__pandalockers": "",
       "bizpanda": ""
@@ -1227,7 +1227,7 @@
     "cats": [
       10
     ],
-    "icon": "OneStat.png",
+    "icon": "OneStat.svg",
     "js": {
       "OneStat_Pageview": ""
     },
@@ -1515,7 +1515,7 @@
     "dom": [
       "link[href*='onuniverse-assets.imgix.net'], img[src*='onuniverse-assets.imgix.net']"
     ],
-    "icon": "OnUniverse.png",
+    "icon": "OnUniverse.svg",
     "pricing": [
       "freemium",
       "low",
@@ -1594,7 +1594,7 @@
       6
     ],
     "cpe": "cpe:2.3:a:open-classifieds:open_classifieds:*:*:*:*:*:*:*:*",
-    "icon": "Open Classifieds.png",
+    "icon": "Open Classifieds.svg",
     "meta": {
       "author": "open-classifieds\\.com",
       "copyright": "Open Classifieds ?([0-9.]+)?\\;version:\\1"
@@ -1610,7 +1610,7 @@
     "dom": [
       "meta[name='openedx-release-line'], #footer-openedx, .openedx, .open-edx-logo, .open-edx-link, .footer-about-openedx, a[href*='https://open.edx.org'], a[href*='https://openedx.org'], img[src*='https://files.edx.org/openedx-logos/'][alt='Powered by Open edX']"
     ],
-    "icon": "Open edX.png",
+    "icon": "Open edX.svg",
     "oss": true,
     "website": "https://openedx.org/"
   },
@@ -1618,7 +1618,7 @@
     "cats": [
       6
     ],
-    "icon": "Open eShop.png",
+    "icon": "Open eShop.svg",
     "implies": [
       "PHP"
     ],
@@ -1649,7 +1649,7 @@
     },
     "cpe": "cpe:2.3:a:public_knowledge_project:open_journal_systems:*:*:*:*:*:*:*:*",
     "description": "Open Journal Systems (OJS) is an open-source software application for managing and publishing scholarly journals.",
-    "icon": "Open Journal Systems.png",
+    "icon": "Open Journal Systems.svg",
     "implies": [
       "PHP"
     ],
@@ -1800,7 +1800,7 @@
     "html": [
       "<link href=\"/opencms/"
     ],
-    "icon": "OpenCms.png",
+    "icon": "OpenCms.svg",
     "implies": [
       "Java"
     ],
@@ -1852,7 +1852,7 @@
     "cookies": {
       "OpenGrok": ""
     },
-    "icon": "OpenGrok.png",
+    "icon": "OpenGrok.svg",
     "implies": [
       "Java"
     ],
@@ -1899,7 +1899,7 @@
     "headers": {
       "X-Powered-By": "OpenNemas"
     },
-    "icon": "OpenNemas.png",
+    "icon": "OpenNemas.svg",
     "meta": {
       "generator": "OpenNemas"
     },
@@ -1931,7 +1931,7 @@
       91
     ],
     "description": "Openpay is an innovative online and in-store payment solution enabling you to purchase now and pay later, with no interest.",
-    "icon": "openpay.png",
+    "icon": "openpay.svg",
     "scriptSrc": [
       "openpay\\.com.\\au"
     ],
@@ -2045,7 +2045,7 @@
     "html": [
       "<!--[^>]+published by Open Text Web Solutions"
     ],
-    "icon": "OpenText Web Solutions.png",
+    "icon": "OpenText Web Solutions.svg",
     "implies": [
       "Microsoft ASP.NET"
     ],
@@ -2208,7 +2208,7 @@
       73
     ],
     "description": "OpinionLab is a omnichannel customer feedback solution provider.",
-    "icon": "OpinionLab.png",
+    "icon": "OpinionLab.svg",
     "js": {
       "OOo.Browser": "",
       "OOo.version": "([\\d.]+)\\;version:\\1"
@@ -2762,7 +2762,7 @@
       90
     ],
     "description": "Orankl is a provider email marketing and review services.",
-    "icon": "Orankl.png",
+    "icon": "Orankl.svg",
     "js": {
       "Orankl": "",
       "oranklInit": ""
@@ -2882,7 +2882,7 @@
       100
     ],
     "description": "Order Deadline is an estimated delivery, countdown timer, shipping date Shopify app.",
-    "icon": "Order Deadline.png",
+    "icon": "Order Deadline.svg",
     "implies": [
       "Shopify"
     ],
@@ -3048,7 +3048,7 @@
     "dom": [
       "a[href*='.orderyoyo.com/'][target='_blank']"
     ],
-    "icon": "OrderYOYO.png",
+    "icon": "OrderYOYO.svg",
     "js": {
       "SmartBannerOY": ""
     },
@@ -3184,7 +3184,7 @@
       "<(?:input|a)[^>]+name=\"osCsid\"",
       "<(?:tr|td|table)class=\"[^\"]*infoBoxHeading"
     ],
-    "icon": "osCommerce.png",
+    "icon": "osCommerce.svg",
     "implies": [
       "PHP",
       "MySQL"
@@ -3269,7 +3269,7 @@
     "html": [
       "<!--\\s+OTRS: Copyright"
     ],
-    "icon": "otrs.png",
+    "icon": "otrs.svg",
     "implies": [
       "Perl"
     ],
@@ -3291,7 +3291,7 @@
     "html": [
       "<div[^>]+class=[\"']wp-block-themeisle-blocks-*"
     ],
-    "icon": "otter-blocks.png",
+    "icon": "otter-blocks.svg",
     "requires": [
       "WordPress"
     ],
@@ -3459,7 +3459,7 @@
       36
     ],
     "description": "Outpush monetizes web push notifications; publishers load an SDK from cdn.pushmaster-cdn.xyz which beacons to ingest.pushmaster-cdn.xyz.",
-    "icon": "Outpush.png",
+    "icon": "Outpush.svg",
     "js": {
       "pushmasterTag": ""
     },
@@ -3661,7 +3661,7 @@
     "html": [
       "<link [^>]*href=\"[^\"]+owl\\.carousel(?:\\.min)?\\.css"
     ],
-    "icon": "OWL Carousel.png",
+    "icon": "OWL Carousel.svg",
     "implies": [
       "jQuery"
     ],
@@ -3739,7 +3739,7 @@
       69
     ],
     "description": "Oxi Social Login provides one click login with services like Facebook, Google and many more.",
-    "icon": "OxiSocialLogin.png",
+    "icon": "OxiSocialLogin.svg",
     "saas": true,
     "scriptSrc": [
       "social-login\\.oxiapps\\.com"

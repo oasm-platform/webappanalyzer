@@ -7,7 +7,7 @@
     "dom": [
       "link[href*='/theme/v2board/assets/']"
     ],
-    "icon": "V2Board.png",
+    "icon": "V2Board.svg",
     "oss": true,
     "website": "https://v2board.com"
   },
@@ -95,7 +95,7 @@
         "exists": ""
       }
     },
-    "icon": "Valorsic Studio.png",
+    "icon": "Valorsic Studio.svg",
     "website": "https://valorsic.studio"
   },
   "Valuad": {
@@ -141,7 +141,7 @@
     "dom": [
       "#vanchat-root"
     ],
-    "icon": "VanChat AI Agent.png",
+    "icon": "VanChat AI Agent.svg",
     "js": {
       "vanchat_app_config": "",
       "vanchat_api_url": ""
@@ -186,7 +186,7 @@
     "html": [
       "<body id=\"(?:DiscussionsPage|vanilla)"
     ],
-    "icon": "Vanilla.png",
+    "icon": "Vanilla.svg",
     "implies": [
       "PHP"
     ],
@@ -757,7 +757,7 @@
       "x-ventryshield-cache-status": "no-cache",
       "x-ventryshield-sid": ""
     },
-    "icon": "ventry_shield.png",
+    "icon": "ventry_shield.svg",
     "website": "https://ventryshield.net"
   },
   "Venyoo": {
@@ -1528,7 +1528,7 @@
     "excludes": [
       "PrestaShop"
     ],
-    "icon": "vibecommerce.png",
+    "icon": "vibecommerce.svg",
     "implies": [
       "PHP"
     ],
@@ -1591,7 +1591,7 @@
     "cats": [
       52
     ],
-    "icon": "Videobot.png",
+    "icon": "Videobot.svg",
     "scripts": [
       "video-bot-iframe\\.vercel\\.app/video-bot\\.js",
       "videobot\\.com/embed/videobot\\.mjs"
@@ -1773,7 +1773,7 @@
     "html": [
       "<[^>]+=\"vgn-?ext"
     ],
-    "icon": "Vignette.png",
+    "icon": "Vignette.svg",
     "website": "https://www.vignette.com"
   },
   "VikaOn": {
@@ -2083,7 +2083,7 @@
       52
     ],
     "description": "Virtual Chat is a live-chat service for web sites.",
-    "icon": "Virtual Chat.png",
+    "icon": "Virtual Chat.svg",
     "saas": true,
     "scriptSrc": [
       "virtual-chat\\.co\\.il/"
@@ -2272,7 +2272,7 @@
       74
     ],
     "description": "Visiopt™ is a powerful yet easy to use AI-driven Optimization System that enables you to manufacture your perfect customer at scale like a well oiled machine.",
-    "icon": "visiopt.png",
+    "icon": "visiopt.svg",
     "js": {
       "visiopt_code": ""
     },
@@ -2540,7 +2540,7 @@
     "cookies": {
       "VivvoSessionId": ""
     },
-    "icon": "VIVVO.png",
+    "icon": "VIVVO.svg",
     "js": {
       "vivvo": ""
     },
@@ -2613,7 +2613,7 @@
         "^cloudhealth="
       ]
     },
-    "icon": "VMware.png",
+    "icon": "VMware.svg",
     "saas": true,
     "website": "https://www.vmware.com"
   },
@@ -2852,7 +2852,7 @@
     "html": [
       "<script [^>]*src=\"[^\"]*voog\\.com/tracker\\.js"
     ],
-    "icon": "Voog.png",
+    "icon": "Voog-png.svg",
     "scriptSrc": [
       "voog\\.com/tracker\\.js"
     ],
@@ -3002,7 +3002,7 @@
     "html": [
       "<a[^>]+>Powered By VP-ASP Shopping Cart</a>"
     ],
-    "icon": "VP-ASP.png",
+    "icon": "VP-ASP.svg",
     "implies": [
       "Microsoft ASP.NET"
     ],
@@ -3367,7 +3367,7 @@
     "dom": [
       "div[class*='vxe-table']"
     ],
-    "icon": "vxe-table.png",
+    "icon": "vxe-table.svg",
     "oss": true,
     "requires": [
       "Vue.js"

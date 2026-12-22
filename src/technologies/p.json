@@ -251,7 +251,7 @@
     "headers": {
       "x-powered-by": "PAGEFAI CMS"
     },
-    "icon": "Pagefai.png",
+    "icon": "Pagefai.svg",
     "pricing": [
       "poa"
     ],
@@ -281,7 +281,7 @@
       1
     ],
     "cpe": "cpe:2.3:a:pagekit:pagekit:*:*:*:*:*:*:*:*",
-    "icon": "Pagekit.png",
+    "icon": "Pagekit.svg",
     "meta": {
       "generator": "Pagekit"
     },
@@ -296,7 +296,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/pagelayer/'], #pagelayer-frontend-css, #pagelayer-global-styles, .pagelayer-body, .pagelayer-header, .pagelayer-footer, .pagelayer-content"
     ],
-    "icon": "PageLayer.png",
+    "icon": "PageLayer.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -720,7 +720,7 @@
     "html": [
       "<link[^>]*/papaya-themes/"
     ],
-    "icon": "papaya CMS.png",
+    "icon": "papaya CMS.svg",
     "implies": [
       "PHP"
     ],
@@ -833,7 +833,7 @@
         "parallels-domain-verification="
       ]
     },
-    "icon": "Parallels.png",
+    "icon": "Parallels.svg",
     "saas": true,
     "website": "https://www.parallels.com"
   },
@@ -949,7 +949,7 @@
     "headers": {
       "X-Powered-By": "Pars Elecom Portal"
     },
-    "icon": "parselecom.png",
+    "icon": "parselecom.svg",
     "implies": [
       "Microsoft ASP.NET",
       "IIS",
@@ -1160,7 +1160,7 @@
       6
     ],
     "description": "Parttrap ONE is a complete solution including PIM, CMS, business optimization and ERP integration.",
-    "icon": "Parttrap.png",
+    "icon": "Parttrap.svg",
     "implies": [
       "Handlebars",
       "Microsoft ASP.NET",
@@ -1936,7 +1936,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/pdf-embedder/']"
     ],
-    "icon": "PDF Embedder.png",
+    "icon": "PDF Embedder.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -2133,7 +2133,7 @@
       2
     ],
     "description": "PeerBoard is a plug-and-play community solution, which helps groups, clubs, startups, marketplaces and businesses create discussion forums.",
-    "icon": "PeerBoard.png",
+    "icon": "PeerBoard.svg",
     "pricing": [
       "freemium",
       "low",
@@ -2291,7 +2291,7 @@
     "headers": {
       "X-Powered-By": "PencilBlue"
     },
-    "icon": "PencilBlue.png",
+    "icon": "PencilBlue.svg",
     "implies": [
       "Node.js"
     ],
@@ -2389,7 +2389,7 @@
     "html": [
       "<[^>]+class=\"perc-region\""
     ],
-    "icon": "Percussion.png",
+    "icon": "Percussion.svg",
     "meta": {
       "generator": "(?:Percussion|Rhythmyx)"
     },
@@ -2601,7 +2601,7 @@
     "dom": [
       "script#peripl-script"
     ],
-    "icon": "Peripl.png",
+    "icon": "Peripl.svg",
     "pricing": [
       "recurring",
       "low"
@@ -2621,7 +2621,7 @@
     "headers": {
       "Server": "\\bPerl\\b(?: ?/?v?([\\d.]+))?\\;version:\\1"
     },
-    "icon": "Perl.png",
+    "icon": "Perl.svg",
     "website": "https://perl.org"
   },
   "Permutive": {
@@ -2800,7 +2800,7 @@
     "cats": [
       12
     ],
-    "icon": "Phaser.png",
+    "icon": "Phaser.svg",
     "js": {
       "Phaser": "",
       "Phaser.VERSION": "^(.+)$\\;version:\\1"
@@ -2881,7 +2881,7 @@
     "cats": [
       18
     ],
-    "icon": "sazito-phoenix.png",
+    "icon": "sazito-phoenix.svg",
     "implies": [
       "React",
       "Webpack",
@@ -3172,7 +3172,7 @@
     "html": [
       "<!--phpalbum ([.\\d\\s]+)-->\\;version:\\1"
     ],
-    "icon": "phpAlbum.png",
+    "icon": "phpAlbum.svg",
     "implies": [
       "PHP"
     ],
@@ -3197,7 +3197,7 @@
       "<img[^>]+i_icon_mini",
       "<table class=\"[^\"]*forumline"
     ],
-    "icon": "phpBB.png",
+    "icon": "phpBB.svg",
     "implies": [
       "PHP"
     ],
@@ -3243,7 +3243,7 @@
     "cats": [
       47
     ],
-    "icon": "phpdebugbar.png",
+    "icon": "phpdebugbar.svg",
     "js": {
       "PhpDebugBar": "",
       "phpdebugbar": ""
@@ -3358,7 +3358,7 @@
       1
     ],
     "cpe": "cpe:2.3:a:phpsqlitecms:phpsqlitecms:*:*:*:*:*:*:*:*",
-    "icon": "phpSQLiteCMS.png",
+    "icon": "phpSQLiteCMS.svg",
     "implies": [
       "PHP",
       "SQLite"
@@ -3390,7 +3390,7 @@
     "html": [
       "(?:Powered|Code) by <a href=\"[^\"]+phpwind\\.net"
     ],
-    "icon": "phpwind.png",
+    "icon": "phpwind.svg",
     "implies": [
       "PHP"
     ],
@@ -3484,7 +3484,7 @@
       59
     ],
     "description": "Mobile-friendly, responsive, and lightweight jQuery date & time input picker.",
-    "icon": "pickadate.js.png",
+    "icon": "pickadate.js.svg",
     "js": {
       "pickadate": ""
     },
@@ -3536,7 +3536,7 @@
       100
     ],
     "description": "PickyStory is the ecommerce conversion platform.",
-    "icon": "PickyStory.png",
+    "icon": "PickyStory.svg",
     "implies": [
       "Shopify"
     ],
@@ -3684,7 +3684,7 @@
       "a[href^='https://join.piefed.social']",
       "link[href*='/static/images/piefed_logo_icon']"
     ],
-    "icon": "PieFed.png",
+    "icon": "PieFed.svg",
     "oss": true,
     "website": "https://join.piefed.social"
   },
@@ -4329,7 +4329,7 @@
       96
     ],
     "description": "Pixlee TurnTo is a social UGC, ratings and reviews, and influencer marketing platform for community-driven brands.",
-    "icon": "Pixelee TurnTo.png",
+    "icon": "Pixelee TurnTo.svg",
     "js": {
       "Pixlee": "",
       "Pixlee_Analytics": "",
@@ -4382,7 +4382,7 @@
     "dom": [
       "form[name*='pizzanetz']"
     ],
-    "icon": "PizzaNetz.png",
+    "icon": "PizzaNetz.svg",
     "pricing": [
       "low",
       "recurring"
@@ -4465,7 +4465,7 @@
       49
     ],
     "description": "Planet is a feed aggregator, which creates pages with entries from the original feeds in chronological order, most recent entries first.",
-    "icon": "Planet.png",
+    "icon": "Planet.svg",
     "meta": {
       "generator": "^Planet(?:/([\\d.]+))?\\;version:\\1"
     },
@@ -5284,7 +5284,7 @@
     "cats": [
       5
     ],
-    "icon": "Po.st.png",
+    "icon": "Po.st.svg",
     "js": {
       "pwidget_config": ""
     },
@@ -5374,7 +5374,7 @@
     "dom": [
       "iframe[src*='podbean.com']"
     ],
-    "icon": "Podbean.png"
+    "icon": "Podbean.svg"
   },
   "Podia": {
     "cats": [
@@ -5499,7 +5499,7 @@
       "a[href*=\"app.podscribe.ai/\"]",
       "img[src*=\"podscribe.com/\"]"
     ],
-    "icon": "Podscribe.png",
+    "icon": "Podscribe.svg",
     "scriptSrc": [
       "podscribe\\.(?:ai|com)/"
     ],
@@ -5513,7 +5513,7 @@
       36
     ],
     "description": "Podsights is attribution technology platform that brands and agencies use to measure and scale their podcast advertising",
-    "icon": "Podsights.png",
+    "icon": "Podsights.svg",
     "scriptSrc": [
       "cdn\\.pdst\\.fm"
     ],
@@ -5724,7 +5724,7 @@
     "html": [
       "(?:<polymer-[^>]+|<link[^>]+rel=\"import\"[^>]+/polymer\\.html\")"
     ],
-    "icon": "Polymer.png",
+    "icon": "Polymer.svg",
     "js": {
       "Polymer.version": "^(.+)$\\;version:\\1"
     },
@@ -5928,7 +5928,7 @@
     "dom": [
       "link#popularfx-style-css"
     ],
-    "icon": "PopularFX.png",
+    "icon": "PopularFX.svg",
     "pricing": [
       "freemium",
       "low",
@@ -6206,7 +6206,7 @@
     "html": [
       "<div class=\"posterous"
     ],
-    "icon": "Posterous.png",
+    "icon": "Posterous.svg",
     "js": {
       "Posterous": ""
     },
@@ -6426,7 +6426,7 @@
     "cats": [
       6
     ],
-    "icon": "powerboutique.png",
+    "icon": "powerboutique.svg",
     "scriptSrc": [
       "powerboutique"
     ],
@@ -6492,7 +6492,7 @@
       "<a[^>]+title=\"POWERGAP",
       "<input type=\"hidden\" name=\"shopid\""
     ],
-    "icon": "Powergap.png",
+    "icon": "Powergap.svg",
     "saas": true,
     "website": "https://powergap.de"
   },
@@ -6787,7 +6787,7 @@
       87
     ],
     "description": "Chat with your website visitors via their favorite channels with Chaty by Premio.",
-    "icon": "Premio.png",
+    "icon": "Premio.svg",
     "js": {
       "chaty_settings.chaty_widgets": "",
       "chaty_settings.object_settings": ""
@@ -7065,7 +7065,7 @@
       100
     ],
     "description": "Pretty Damn Quick is a Shopify app for eCommerce brands to deliver personalized checkout experiences.",
-    "icon": "PrettyDamnQuick.png",
+    "icon": "PrettyDamnQuick.svg",
     "implies": [
       "Shopify"
     ],
@@ -7107,7 +7107,7 @@
     "html": [
       "(?:<link [^>]*href=\"[^\"]*prettyPhoto(?:\\.min)?\\.css|<a [^>]*rel=\"prettyPhoto)"
     ],
-    "icon": "prettyPhoto.png",
+    "icon": "prettyPhoto.svg",
     "implies": [
       "jQuery"
     ],
@@ -7147,7 +7147,7 @@
       97
     ],
     "description": "PriceSpider is an advanced retail data technology company that provides insights about consumer purchasing behavior.",
-    "icon": "PriceSpider.png",
+    "icon": "PriceSpider.svg",
     "js": {
       "PriceSpider.version": "(.+)\\;version:\\1"
     },
@@ -7350,7 +7350,7 @@
       "img[src*=\"printify.com\"]",
       "img[src*=\"images-api.printify.com\"]"
     ],
-    "icon": "Printify.png",
+    "icon": "Printify.svg",
     "scriptSrc": [
       "printify\\.com"
     ],
@@ -7901,7 +7901,7 @@
       59
     ],
     "description": "Responsive progress bars with animated SVG paths.",
-    "icon": "ProgressBar.js.png",
+    "icon": "ProgressBar.js.svg",
     "oss": true,
     "scriptSrc": [
       "cdnjs\\.cloudflare\\.com\\/ajax\\/libs\\/progressbar\\.js\\/([\\d\\.]+)\\/progressbar(?:\\.min)?\\.js\\;version:\\1",
@@ -7920,7 +7920,7 @@
     "html": [
       "<div[^>]+id=\"pw_adbox_"
     ],
-    "icon": "Project Wonderful.png",
+    "icon": "Project Wonderful.svg",
     "js": {
       "pw_adloader": ""
     },
@@ -8080,7 +8080,7 @@
     "headers": {
       "Server": "^PRONOTE\\s[\\d]{4}\\s-\\s([\\d\\.]+)\\;version:\\1"
     },
-    "icon": "PRONOTE.png",
+    "icon": "PRONOTE.svg",
     "meta": {
       "application-name": "^PRONOTE$"
     },
@@ -8243,7 +8243,7 @@
         "firstfind\\.n(?:l|et)"
       ]
     },
-    "icon": "Proserve.png",
+    "icon": "Proserve.svg",
     "website": "https://proserve.nl"
   },
   "ProSites": {
@@ -8364,7 +8364,7 @@
     ],
     "cpe": "cpe:2.3:a:prototypejs:prototype:*:*:*:*:*:*:*:*",
     "description": "Prototype is a JavaScript Framework that aims to ease development of web applications.",
-    "icon": "Prototype.png",
+    "icon": "Prototype.svg",
     "js": {
       "Prototype.Version": "^(.+)$\\;version:\\1"
     },
@@ -8669,7 +8669,7 @@
       36
     ],
     "description": "PubGuru is a header wrapper and ad ops platform.",
-    "icon": "PubGuru.png",
+    "icon": "PubGuru.svg",
     "js": {
       "pg.version": "^([\\d\\.]+)$\\;version:\\1\\;confidence:25"
     },
@@ -8730,7 +8730,7 @@
     "html": [
       "<div[^>]+class=[\"']wp-block-advgb-*"
     ],
-    "icon": "publishpress-blocks.png",
+    "icon": "publishpress-blocks.svg",
     "requires": [
       "WordPress"
     ],
@@ -8893,7 +8893,7 @@
       59
     ],
     "description": "PubSubJS is a topic-based publish/subscribe library written in JavaScript.",
-    "icon": "pubsub-js.png",
+    "icon": "pubsub-js.svg",
     "js": {
       "PubSub": "",
       "PubSub.version": "^(.+)$\\;version:\\1"
@@ -8906,7 +8906,7 @@
       67
     ],
     "description": "PubTech is a consent management platform helping brands and businesses collect, store and leverage their customer consents.",
-    "icon": "PubTech.png",
+    "icon": "PubTech.svg",
     "js": {
       "__pub_tech_cmp_config": ""
     },
@@ -8971,7 +8971,7 @@
     },
     "cpe": "cpe:2.3:a:pulsesecure:pulse_connect_secure:*:*:*:*:*:*:*:*",
     "description": "Pulse Secure allows to deploy VPNs to securely to your internal resources.",
-    "icon": "PulseSecure.png",
+    "icon": "PulseSecure.svg",
     "url": [
       "/dana-na/auth/"
     ],
@@ -9074,7 +9074,7 @@
       52
     ],
     "description": "Pure Chat is a live chat solution for small to mid-sized teams.",
-    "icon": "Pure Chat.png",
+    "icon": "Pure Chat.svg",
     "js": {
       "PCWidget": "",
       "purechatApi": ""
@@ -9503,7 +9503,7 @@
       108
     ],
     "description": "PWA Studio is a collection of tools that lets developers build complex Progressive Web Applications on top of Magento 2 or Adobe Commerce stores.",
-    "icon": "PWA Studio.png",
+    "icon": "PWA Studio.svg",
     "js": {
       "__fetchLocaleData__": "\\;confidence:50",
       "fetchRootComponent": "\\;confidence:50"

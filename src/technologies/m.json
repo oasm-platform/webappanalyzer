@@ -4,7 +4,7 @@
       1
     ],
     "description": "MAAK is a Laravel based CMS developed by Mahdi Akbari.",
-    "icon": "MAAK.png",
+    "icon": "MAAK.svg",
     "meta": {
       "author": "^MAAK$"
     },
@@ -101,7 +101,7 @@
     "cats": [
       36
     ],
-    "icon": "MadAdsMedia.png",
+    "icon": "MadAdsMedia.svg",
     "js": {
       "setMIframe": "",
       "setMRefURL": ""
@@ -344,7 +344,7 @@
       14
     ],
     "description": "Magisto is a video management solution designed to help marketing professionals, agencies, and businesses of all sizes.",
-    "icon": "Magisto.png",
+    "icon": "Magisto.svg",
     "js": {
       "MagistoPlayerFrame": "",
       "magisto_server": ""
@@ -411,7 +411,7 @@
       59
     ],
     "description": "Magnific Popup is a responsive lightbox & dialog script with focus on performance and providing best experience for user with any device.",
-    "icon": "Magnific Popup.png",
+    "icon": "Magnific Popup.svg",
     "oss": true,
     "scriptSrc": [
       "magnific-popup(?:\\.min)?\\.js(?:\\?v(?:er)?=((?:\\d+\\.)+\\d+))?\\;version:\\1"
@@ -532,7 +532,7 @@
       59
     ],
     "description": "Mailcheck is a JavaScript library designed to address the issue of misspelled email addresses during user input.",
-    "icon": "Mailcheck.png",
+    "icon": "Mailcheck.svg",
     "oss": true,
     "scriptSrc": [
       "mailcheck(?:\\.min)?\\.js(?:\\?v(?:er)?=(\\d+\\.\\d+\\.\\d+))?\\;version:\\1"
@@ -796,7 +796,7 @@
       87
     ],
     "description": "WordPress plugin to create email signup forms that convert visitors into subscribers combined with email automation and newsletter features.",
-    "icon": "MailOptin.png",
+    "icon": "MailOptin.svg",
     "js": {
       "mailoptin_globals": ""
     },
@@ -960,7 +960,7 @@
     "cats": [
       68
     ],
-    "icon": "Make-Sense.png",
+    "icon": "Make-Sense.svg",
     "scriptSrc": [
       "mk-sense\\.com/aweb\\?license"
     ],
@@ -1081,7 +1081,7 @@
     "excludes": [
       "Joomla"
     ],
-    "icon": "Mambo.png",
+    "icon": "Mambo.svg",
     "meta": {
       "generator": "Mambo"
     },
@@ -1455,7 +1455,7 @@
     "dom": [
       "link[href*='wp-content/plugins/mappress-google-maps-for-wordpress/'], #mappress-leaflet-css, #mappress-css"
     ],
-    "icon": "MapPress.png",
+    "icon": "MapPress.svg",
     "oss": true,
     "pricing": [
       "low",
@@ -1474,7 +1474,7 @@
     "dom": [
       "div.maptalks-wrapper"
     ],
-    "icon": "Maptalks.png",
+    "icon": "Maptalks.svg",
     "js": {
       "map._eventMap": "",
       "maptalks.GeoJSON": ""
@@ -1725,7 +1725,7 @@
       "_mp_permissions": "^session\\^"
     },
     "description": "Marketpath CMS is a hosted website content management system used by businesses, churches and schools.",
-    "icon": "Marketpath CMS.png",
+    "icon": "Marketpath CMS.svg",
     "implies": [
       "Azure",
       "ZURB Foundation"
@@ -1978,7 +1978,7 @@
     "headers": {
       "X-Powered-Framework": "MasterkinG(?:)"
     },
-    "icon": "Masterking32.png",
+    "icon": "Masterking32.svg",
     "meta": {
       "generator": "^MasterkinG(?:)"
     },
@@ -2342,7 +2342,7 @@
     "dom": [
       "link[href*='/wp-content/uploads/maxmegamenu/'], link[href*='/wp-content/plugins/megamenu-pro/'], link#megamenu-css, .mega-menu, .max-mega-menu, .mega-menu-megamenu, .mega-menu-primary, .mega-menu-item"
     ],
-    "icon": "Max Mega Menu.png",
+    "icon": "Max Mega Menu.svg",
     "js": {
       "megamenu": ""
     },
@@ -2368,7 +2368,7 @@
       "Server": "^NetDNA",
       "X-CDN-Forward": "^maxcdn$"
     },
-    "icon": "MaxCDN.png",
+    "icon": "MaxCDN.svg",
     "website": "https://www.maxcdn.com"
   },
   "maxcluster": {
@@ -2381,7 +2381,7 @@
         "\\.maxcluster\\.net"
       ]
     },
-    "icon": "maxcluster.png",
+    "icon": "maxcluster.svg",
     "website": "https://maxcluster.de"
   },
   "Maxemail": {
@@ -2573,7 +2573,7 @@
     "dom": [
       "a[href*='mdsbrand.com/']"
     ],
-    "icon": "MDS Brand.png",
+    "icon": "MDS Brand.svg",
     "pricing": [
       "poa"
     ],
@@ -2825,7 +2825,7 @@
     "html": [
       "(?:<iframe id=\"meebo-iframe\"|Meebo\\('domReady'\\))"
     ],
-    "icon": "Meebo.png",
+    "icon": "Meebo.svg",
     "js": {
       "Meebo._": ""
     },
@@ -3498,7 +3498,7 @@
     "html": [
       "<!-- Methode uuid: \"[a-f\\d]+\" ?-->"
     ],
-    "icon": "Methode.png",
+    "icon": "Methode.svg",
     "meta": {
       "eomportal-id": "\\d+",
       "eomportal-instanceid": "\\d+",
@@ -3585,7 +3585,7 @@
     "dom": [
       "img[src*=\"tracker.metricool.com/\"]"
     ],
-    "icon": "Metricool.png",
+    "icon": "Metricool.svg",
     "js": {
       "beTracker": ""
     },
@@ -3679,7 +3679,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/metronet-profile-picture/']"
     ],
-    "icon": "Metronet Profile Picture.png",
+    "icon": "Metronet Profile Picture.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -3809,7 +3809,7 @@
       1
     ],
     "description": "MGPanel has it all, a content management system that gives programmers the freedom to create professional web pages from scratch, also providing their clients with a self-managing platform.",
-    "icon": "MGPanel.png",
+    "icon": "MGPanel.svg",
     "implies": [
       "MySQL"
     ],
@@ -4572,7 +4572,7 @@
     "headers": {
       "Server": "mini_httpd(?:/([\\d.]+))?\\;version:\\1"
     },
-    "icon": "mini_httpd.png",
+    "icon": "mini_httpd.svg",
     "website": "https://acme.com/software/mini_httpd"
   },
   "MiniBC": {
@@ -4637,7 +4637,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/miniorange-login-openid/'], #js-cookie-script-js, #mo-social-login-script-js"
     ],
-    "icon": "MiniOrange Login.png",
+    "icon": "MiniOrange Login.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -4685,7 +4685,7 @@
       10
     ],
     "description": "Mint is an extensible, self-hosted web site analytics program.",
-    "icon": "Mint.png",
+    "icon": "Mint.svg",
     "js": {
       "Mint": ""
     },
@@ -4825,7 +4825,7 @@
         "miro-verification="
       ]
     },
-    "icon": "Miro.png",
+    "icon": "Miro.svg",
     "saas": true,
     "website": "https://miro.com"
   },
@@ -5151,7 +5151,7 @@
     "headers": {
       "X-Powered-By": "Mobify"
     },
-    "icon": "Mobify.png",
+    "icon": "Mobify.svg",
     "js": {
       "Mobify": ""
     },
@@ -5216,7 +5216,7 @@
     "cats": [
       59
     ],
-    "icon": "MochiKit.png",
+    "icon": "MochiKit.svg",
     "js": {
       "MochiKit": "",
       "MochiKit.MochiKit.VERSION": "^(.+)$\\;version:\\1"
@@ -5302,7 +5302,7 @@
     "headers": {
       "Server": "mod_perl(?:/([\\d\\.]+))?\\;version:\\1"
     },
-    "icon": "mod_perl.png",
+    "icon": "mod_perl.svg",
     "implies": [
       "Perl",
       "Apache HTTP Server"
@@ -5318,7 +5318,7 @@
     "headers": {
       "Server": "mod_python(?:/([\\d.]+))?\\;version:\\1"
     },
-    "icon": "mod_python.png",
+    "icon": "mod_python.svg",
     "implies": [
       "Python",
       "Apache HTTP Server"
@@ -5366,7 +5366,7 @@
     "headers": {
       "Server": "mod_ssl(?:/([\\d.]+))?\\;version:\\1"
     },
-    "icon": "mod_ssl.png",
+    "icon": "mod_ssl.svg",
     "implies": [
       "Apache HTTP Server"
     ],
@@ -5382,7 +5382,7 @@
       "Server": "mod_wsgi(?:/([\\d.]+))?\\;version:\\1",
       "X-Powered-By": "mod_wsgi(?:/([\\d.]+))?\\;version:\\1"
     },
-    "icon": "mod_wsgi.png",
+    "icon": "mod_wsgi.svg",
     "implies": [
       "Python\\;confidence:50",
       "Apache HTTP Server"
@@ -5518,7 +5518,7 @@
     "cats": [
       6
     ],
-    "icon": "modified.png",
+    "icon": "modified.svg",
     "meta": {
       "generator": "\\(c\\) by modified eCommerce Shopsoftware ------ http://www\\.modified-shop\\.org"
     },
@@ -5877,7 +5877,7 @@
     "html": [
       "<img[^>]+\\.mollom\\.com"
     ],
-    "icon": "Mollom.png",
+    "icon": "Mollom.svg",
     "scriptSrc": [
       "mollom(?:\\.min)?\\.js"
     ],
@@ -6100,7 +6100,7 @@
     "headers": {
       "Server": "Mongrel"
     },
-    "icon": "Mongrel.png",
+    "icon": "Mongrel.svg",
     "implies": [
       "Ruby"
     ],
@@ -6146,7 +6146,7 @@
     "headers": {
       "Server": "Monkey/?([\\d.]+)?\\;version:\\1"
     },
-    "icon": "Monkey HTTP Server.png",
+    "icon": "Monkey HTTP Server.svg",
     "website": "https://monkey-project.com"
   },
   "Mono": {
@@ -6698,7 +6698,7 @@
       36
     ],
     "description": "MNTN Performance TV is a CTV advertising platform with targeting, measurement, and optimization for amplifying marketers' performance goals.",
-    "icon": "Mountain.png",
+    "icon": "Mountain.svg",
     "scriptSrc": [
       "dx\\.mountain\\.com",
       "px\\.mountain\\.com"
@@ -6899,7 +6899,7 @@
       99
     ],
     "description": "MRW is a Spanish courier company specialised in express national and international shipping services.",
-    "icon": "MRW.png",
+    "icon": "MRW.svg",
     "requiresCategory": [
       6
     ],
@@ -6945,7 +6945,7 @@
       6
     ],
     "description": "MSHOP is an all-in-one ecommerce platform.",
-    "icon": "MSHOP.png",
+    "icon": "MSHOP.svg",
     "pricing": [
       "low",
       "recurring"
@@ -7131,7 +7131,7 @@
       12
     ],
     "description": "Mustache is a web template system.",
-    "icon": "Mustache.png",
+    "icon": "Mustache.svg",
     "js": {
       "Mustache.version": "^(.+)$\\;version:\\1"
     },
@@ -7326,7 +7326,7 @@
     "cats": [
       5
     ],
-    "icon": "MyBlogLog.png",
+    "icon": "MyBlogLog.svg",
     "scriptSrc": [
       "pub\\.mybloglog\\.com"
     ],
@@ -7476,7 +7476,7 @@
     "cats": [
       1
     ],
-    "icon": "Mynetcap.png",
+    "icon": "Mynetcap.svg",
     "meta": {
       "generator": "Mynetcap"
     },
@@ -7558,7 +7558,7 @@
       51
     ],
     "description": "MySiteNow provides cloud-based web development services, allowing users to create HTML5 websites and mobile sites.",
-    "icon": "MySiteNow.png",
+    "icon": "MySiteNow.svg",
     "meta": {
       "app-platform": "^MySiteNow$"
     },

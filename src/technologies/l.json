@@ -244,7 +244,7 @@
       91
     ],
     "description": "Laterpay is a service that simplifies payments on the Internet. In addition to the classic immediate purchase option, Laterpay also allows you to buy digital content such as articles or videos now and pay later.",
-    "icon": "laterpay.png",
+    "icon": "laterpay.svg",
     "meta": {
       "laterpay:connector:callbacks:on_user_has_access": "deobfuscateText"
     },
@@ -408,7 +408,7 @@
       29
     ],
     "description": "Layers is a site search and merchandising platform designed to help ecommerce.",
-    "icon": "Layers.png",
+    "icon": "Layers.svg",
     "implies": [
       "Shopify"
     ],
@@ -1015,7 +1015,7 @@
       74
     ],
     "description": "Leaflet is the price testing platform for Shopify.",
-    "icon": "Leaflet platform.png",
+    "icon": "Leaflet platform.svg",
     "implies": [
       "Shopify"
     ],
@@ -1480,7 +1480,7 @@
         "dnsireland\\.(?:com|ie)"
       ]
     },
-    "icon": "LetsHost.png",
+    "icon": "LetsHost.svg",
     "website": "https://letshost.ie"
   },
   "Levar": {
@@ -1507,7 +1507,7 @@
       51
     ],
     "description": "Level 5 is a page builder constructed with WordPress and powered with WP Engine hosting featuring advanced caching and performance optimisation.",
-    "icon": "Level 5.png",
+    "icon": "Level 5.svg",
     "js": {
       "l5_inventory_url": ""
     },
@@ -1585,7 +1585,7 @@
       10
     ],
     "description": "Lexity is the one-stop-shop of ecommerce services for SMBs.",
-    "icon": "Lexity.png",
+    "icon": "Lexity.svg",
     "scriptSrc": [
       "\\.lexity\\.com/"
     ],
@@ -1667,7 +1667,7 @@
     "headers": {
       "Server": "libwww-perl-daemon(?:/([\\d\\.]+))?\\;version:\\1"
     },
-    "icon": "libwww-perl-daemon.png",
+    "icon": "libwww-perl-daemon.svg",
     "implies": [
       "Perl"
     ],
@@ -1838,7 +1838,7 @@
     "html": [
       "<!-- Lightmon Engine Copyright Lightmon"
     ],
-    "icon": "LightMon Engine.png",
+    "icon": "LightMon Engine.svg",
     "implies": [
       "PHP"
     ],
@@ -2631,7 +2631,7 @@
       "x-litespeed-cache": "",
       "x-turbo-charged-by": "LiteSpeed"
     },
-    "icon": "litespeed-cache.png",
+    "icon": "litespeed-cache.svg",
     "requires": [
       "WordPress"
     ],
@@ -2647,7 +2647,7 @@
     "html": [
       " <a [^>]+Powered by Lithium"
     ],
-    "icon": "Lithium.png",
+    "icon": "Lithium.svg",
     "implies": [
       "PHP"
     ],
@@ -2923,7 +2923,7 @@
       11
     ],
     "description": "LiveJournal is a social networking service where users can keep a blog, journal or diary.",
-    "icon": "LiveJournal.png",
+    "icon": "LiveJournal.svg",
     "url": [
       "\\.livejournal\\.com"
     ],
@@ -3054,7 +3054,7 @@
     "headers": {
       "X-Powered-By": "LiveStreet CMS"
     },
-    "icon": "LiveStreet CMS.png",
+    "icon": "LiveStreet CMS.svg",
     "implies": [
       "PHP"
     ],
@@ -3115,7 +3115,7 @@
     "dom": [
       "#lz_overlay_chat"
     ],
-    "icon": "LiveZilla.png",
+    "icon": "LiveZilla.svg",
     "js": {
       "lz_chat_execute": "",
       "lz_code_id": "(?:[\\w\\d]+)",
@@ -3177,7 +3177,7 @@
     "dom": [
       "script#__LOADABLE_REQUIRED_CHUNKS__"
     ],
-    "icon": "Loadable-Components.png",
+    "icon": "Loadable-Components.svg",
     "js": {
       "__LOADABLE_LOADED_CHUNKS__": ""
     },
@@ -3345,7 +3345,7 @@
     "dom": [
       "div[data-scroll-section]"
     ],
-    "icon": "Locomotive Scroll.png",
+    "icon": "Locomotive Scroll.svg",
     "implies": [
       "Lenis"
     ],
@@ -3470,7 +3470,7 @@
     "headers": {
       "X-Powered-By": "^LogaTech$"
     },
-    "icon": "LogaTech.png",
+    "icon": "LogaTech.svg",
     "meta": {
       "generator": "^LogaTech$"
     },
@@ -4077,7 +4077,7 @@
       "script#geoguru-llm-tracking-js-after",
       "style#geoguru-llm-link-styles-inline-css"
     ],
-    "icon": "LovedByAI.png",
+    "icon": "LovedByAI.svg",
     "js": {
       "geoguru_llm_tracking.proxyUrl": "/wp-json/geoguru/v1/llm-source-event"
     },
@@ -4271,7 +4271,7 @@
       18
     ],
     "description": "Luana is a web framework that uses web browser APIs and features to make a cross-platform web app look like a Native one and bring the same experience.",
-    "icon": "Luana.png",
+    "icon": "Luana.svg",
     "implies": [
       "PWA"
     ],
@@ -4517,7 +4517,7 @@
       7
     ],
     "description": "Lychee is a photo-management tool designed to operate on your server or web-space.",
-    "icon": "Lychee.png",
+    "icon": "Lychee.svg",
     "js": {
       "lychee": "",
       "lychee.version": "^(.+)$\\;version:\\1"
@@ -4533,7 +4533,7 @@
       80
     ],
     "description": "LyraThemes Kale is a charming and elegant, aesthetically minimal and uncluttered food blog WordPress theme.",
-    "icon": "LyraThemes.png",
+    "icon": "LyraThemes.svg",
     "js": {
       "kale_responsive_videos": ""
     },

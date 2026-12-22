@@ -407,7 +407,7 @@
     "headers": {
       "Server": "^Warp/(\\d+(?:\\.\\d+)+)?$\\;version:\\1"
     },
-    "icon": "Warp.png",
+    "icon": "Warp.svg",
     "implies": [
       "Haskell"
     ],
@@ -677,7 +677,7 @@
     "dom": [
       "link#weaverx-style-sheet-css"
     ],
-    "icon": "Weaver Xtreme.png",
+    "icon": "Weaver Xtreme.svg",
     "js": {
       "weaverxBottomFooter": "",
       "weaverxMonitorContent": "",
@@ -856,7 +856,7 @@
     "headers": {
       "X-Powered-By": "web2py"
     },
-    "icon": "Web2py.png",
+    "icon": "Web2py.svg",
     "implies": [
       "Python",
       "jQuery"
@@ -1078,7 +1078,7 @@
       1
     ],
     "cpe": "cpe:2.3:a:webedition:webedition_cms:*:*:*:*:*:*:*:*",
-    "icon": "webEdition.png",
+    "icon": "webEdition.svg",
     "meta": {
       "DC.title": "webEdition",
       "generator": "webEdition"
@@ -1098,7 +1098,7 @@
         "ns\\d+\\.webempresa\\.eu"
       ]
     },
-    "icon": "Webempresa.png",
+    "icon": "Webempresa.svg",
     "website": "https://www.webempresa.com"
   },
   "WebEngage": {
@@ -1295,7 +1295,7 @@
     "cookies": {
       "wgSession": ""
     },
-    "icon": "WebGUI.png",
+    "icon": "WebGUI.svg",
     "implies": [
       "Perl"
     ],
@@ -1764,7 +1764,7 @@
       80
     ],
     "description": "Busiprof is a fully responsive and translation-ready WordPress theme by Webriti.",
-    "icon": "Webriti.png",
+    "icon": "Webriti.svg",
     "pricing": [
       "freemium",
       "onetime"
@@ -1793,7 +1793,7 @@
     "cookies": {
       "websale_ac": ""
     },
-    "icon": "Websale.png",
+    "icon": "Websale.svg",
     "website": "https://websale.de"
   },
   "Webscribble": {
@@ -1812,7 +1812,7 @@
     "cats": [
       1
     ],
-    "icon": "WebsiteCreator.png",
+    "icon": "WebsiteCreator.svg",
     "implies": [
       "PHP",
       "MySQL",
@@ -1863,7 +1863,7 @@
       1
     ],
     "cpe": "cpe:2.3:a:websitebaker:websitebaker:*:*:*:*:*:*:*:*",
-    "icon": "WebsiteBaker.png",
+    "icon": "WebsiteBaker.svg",
     "implies": [
       "PHP",
       "MySQL"
@@ -1920,7 +1920,7 @@
       "<link[^>]+rel=[\"']web-socket[\"']",
       "<(?:link|a)[^>]+href=[\"']wss?://"
     ],
-    "icon": "websocket.png",
+    "icon": "websocket-png.svg",
     "website": "https://en.wikipedia.org/wiki/WebSocket"
   },
   "WebSphere": {
@@ -1938,7 +1938,7 @@
     "cats": [
       1
     ],
-    "icon": "WebsPlanet.png",
+    "icon": "WebsPlanet.svg",
     "meta": {
       "generator": "WebsPlanet"
     },
@@ -2002,7 +2002,7 @@
     "html": [
       "<img[^>]+id=\"DCSIMG\"[^>]+webtrends"
     ],
-    "icon": "Webtrends.png",
+    "icon": "Webtrends.svg",
     "js": {
       "WTOptimize": "",
       "WebTrends": ""
@@ -2060,7 +2060,7 @@
       41
     ],
     "description": "WEBXPAY is a specialised online payment gateway that expedites buying and selling in a highly secured environment.",
-    "icon": "WEBXPAY.png",
+    "icon": "WEBXPAY.svg",
     "js": {
       "WEBXPAY": ""
     },
@@ -2422,7 +2422,7 @@
     "cats": [
       5
     ],
-    "icon": "wetter.com.png",
+    "icon": "wetter.com.svg",
     "js": {
       "_wcomDefault": "",
       "_wcomOps": "",
@@ -2840,7 +2840,7 @@
       32
     ],
     "description": "Wigzo is e-commerce marketing automation platform that helps businesses of every size dig deeper into data to find opportunities to increase their sales and revenue.",
-    "icon": "Wigzo.png",
+    "icon": "Wigzo.svg",
     "js": {
       "wigzo": ""
     },
@@ -2925,7 +2925,7 @@
     "html": [
       "Powered by <a href=\"[^>]+WikkaWiki"
     ],
-    "icon": "WikkaWiki.png",
+    "icon": "WikkaWiki.svg",
     "meta": {
       "generator": "WikkaWiki"
     },
@@ -2967,7 +2967,7 @@
     "headers": {
       "Server": "Win32|Win64"
     },
-    "icon": "WindowsServer.png",
+    "icon": "WindowsServer.svg",
     "website": "https://microsoft.com/windowsserver"
   },
   "Windsurf": {
@@ -3031,7 +3031,7 @@
     ],
     "cpe": "cpe:2.3:a:wink:wink:*:*:*:*:*:android:*:*",
     "description": "Wink Toolkit is a JavaScript toolkit used to build mobile web apps.",
-    "icon": "Wink.png",
+    "icon": "Wink.svg",
     "js": {
       "wink.version": "^(.+)$\\;version:\\1"
     },
@@ -3462,7 +3462,7 @@
         "wiz-domain-verification="
       ]
     },
-    "icon": "Wiz.png",
+    "icon": "Wiz.svg",
     "saas": true,
     "website": "https://www.wiz.io"
   },
@@ -3576,7 +3576,7 @@
     "html": [
       "(?:<a href=\"[^>]+wolfcms\\.org[^>]+>Wolf CMS(?:</a>)? inside|Thank you for using <a[^>]+>Wolf CMS)"
     ],
-    "icon": "Wolf CMS.png",
+    "icon": "Wolf CMS.svg",
     "implies": [
       "PHP"
     ],
@@ -3720,7 +3720,7 @@
         }
       }
     },
-    "icon": "WooCommerce Blocks.png",
+    "icon": "WooCommerce Blocks.svg",
     "oss": true,
     "requires": [
       "WordPress",
@@ -3752,7 +3752,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/woocommerce-gateway-paypal-express-checkout/']"
     ],
-    "icon": "WooCommerce PayPal.png",
+    "icon": "WooCommerce PayPal.svg",
     "implies": [
       "PayPal"
     ],
@@ -3776,7 +3776,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/woocommerce-paypal-payments/']"
     ],
-    "icon": "WooCommerce PayPal.png",
+    "icon": "WooCommerce PayPal.svg",
     "implies": [
       "PayPal"
     ],
@@ -3990,7 +3990,7 @@
     "dom": [
       "link[href*='.pubmine.com']"
     ],
-    "icon": "WordAds.png",
+    "icon": "WordAds.svg",
     "pricing": [
       "freemium",
       "payg"
@@ -4227,7 +4227,7 @@
     "html": [
       "<!--[^>]+WP-Super-Cache"
     ],
-    "icon": "wp_super_cache.png",
+    "icon": "wp_super_cache.svg",
     "requires": [
       "WordPress"
     ],
@@ -4622,7 +4622,7 @@
     "dom": [
       "link[href*='/wp-content/cache/wpfc-minified/']"
     ],
-    "icon": "WP Fastest Cache.png",
+    "icon": "WP Fastest Cache.svg",
     "js": {
       "Wpfcll": ""
     },
@@ -4678,7 +4678,7 @@
       87
     ],
     "description": "WP Google Map Plugin allows you to create google maps shortcodes to display responsive google maps on pages, widgets and custom templates.",
-    "icon": "WP Google Map Plugin.png",
+    "icon": "WP Google Map Plugin.svg",
     "implies": [
       "Google Maps"
     ],
@@ -4764,7 +4764,7 @@
       87
     ],
     "description": "WP Maintenance Mode is a WordPress plugin which add a maintenance page to your blog.",
-    "icon": "WP Maintenance Mode.png",
+    "icon": "WP Maintenance Mode.svg",
     "js": {
       "wpmm_vars": ""
     },
@@ -4990,7 +4990,7 @@
     "headers": {
       "host-header": "wpcloud"
     },
-    "icon": "wp-cloud.png",
+    "icon": "wp-cloud.svg",
     "implies": [
       "WordPress"
     ],
@@ -5030,7 +5030,7 @@
     "html": [
       "<!--[^>]+wpCache"
     ],
-    "icon": "wpCache.png",
+    "icon": "wpCache.svg",
     "implies": [
       "PHP"
     ],
@@ -5137,7 +5137,7 @@
       87
     ],
     "description": "WPS Visitor Counter is a plugin for WordPress that counts the number of visitors to a website.",
-    "icon": "WPS Visitor Counter.png",
+    "icon": "WPS Visitor Counter.svg",
     "js": {
       "wpspagevisit": ""
     },
@@ -5156,7 +5156,7 @@
         "^wrike-verification=(?:[a-zA-Z0-9+/]{4})+(?:[a-zA-Z0-9+/]{2}==|[a-zA-Z0-9+/]{3}=)?$"
       ]
     },
-    "icon": "Wrike.png",
+    "icon": "Wrike.svg",
     "saas": true,
     "website": "https://www.wrike.com"
   },
@@ -5168,7 +5168,7 @@
     "dom": [
       "a[href='https://writefreely.org']"
     ],
-    "icon": "WriteFreely.png",
+    "icon": "WriteFreely.svg",
     "meta": {
       "generator": "^WriteFreely$"
     },
@@ -5386,7 +5386,7 @@
       "wysistat": ""
     },
     "description": "Wysistat is a French web analytics and audience measurement service.",
-    "icon": "Wysistat.png",
+    "icon": "Wysistat.svg",
     "js": {
       "_wsq": "",
       "_wysistat": "",

@@ -7,7 +7,7 @@
     "html": [
       "Powered by <a href=\"[^>]+yabbforum"
     ],
-    "icon": "YaBB.png",
+    "icon": "YaBB.svg",
     "website": "https://www.yabbforum.com"
   },
   "YachtSys": {
@@ -314,7 +314,7 @@
     "headers": {
       "Server": "Yaws(?: ([\\d.]+))?\\;version:\\1"
     },
-    "icon": "Yaws.png",
+    "icon": "Yaws.svg",
     "oss": true,
     "website": "https://github.com/erlyaws/yaws"
   },
@@ -524,7 +524,7 @@
       67
     ],
     "description": "Yett is a small webpage library to control the execution of (third party) scripts like analytics.",
-    "icon": "Yett.png",
+    "icon": "Yett.svg",
     "js": {
       "YETT_BLACKLIST": ""
     },
@@ -677,7 +677,7 @@
       6
     ],
     "description": "YNAP provides a suite of B2B luxury services including online and mobile store development, omnichannel logistics, customer care, digital marketing, data-driven merchandising and global strategy development.",
-    "icon": "YNAP.png",
+    "icon": "YNAP.svg",
     "js": {
       "yTos": "",
       "ycookieApiUrl": ""
@@ -731,7 +731,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/duplicate-post/']"
     ],
-    "icon": "Yoast SEO.png",
+    "icon": "Yoast SEO.svg",
     "requires": [
       "WordPress"
     ],
@@ -750,7 +750,7 @@
       "<!-- This site is optimized with the Yoast (?:WordPress )?SEO plugin v([^\\s]+) -\\;version:\\1",
       "<!-- This site is optimized with the Yoast SEO Premium plugin v(?:[^\\s]+) \\(Yoast SEO v([^\\s]+)\\) -\\;version:\\1"
     ],
-    "icon": "Yoast SEO.png",
+    "icon": "Yoast SEO.svg",
     "implies": [
       "WordPress"
     ],
@@ -769,7 +769,7 @@
     "html": [
       "<!-- This site is optimized with Yoast SEO for Shopify -->"
     ],
-    "icon": "yoast-seo-shopify.png",
+    "icon": "yoast-seo-shopify.svg",
     "implies": [
       "Shopify"
     ],
@@ -788,7 +788,7 @@
     "html": [
       "<!-- This site is optimized with the Yoast SEO Premium plugin v([^\\s]+) \\;version:\\1"
     ],
-    "icon": "Yoast SEO.png",
+    "icon": "Yoast SEO.svg",
     "oss": true,
     "pricing": [
       "low",
@@ -1122,7 +1122,7 @@
     "headers": {
       "X-Generator": "^YouDraw"
     },
-    "icon": "YouDraw.png",
+    "icon": "YouDraw.svg",
     "meta": {
       "generator": "^YouDraw"
     },

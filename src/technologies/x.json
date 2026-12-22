@@ -55,7 +55,7 @@
       59
     ],
     "cpe": "cpe:2.3:a:xajax:xajax:*:*:*:*:*:*:*:*",
-    "icon": "Xajax.png",
+    "icon": "Xajax.svg",
     "scriptSrc": [
       "xajax_core.*\\.js"
     ],
@@ -68,7 +68,7 @@
     "html": [
       "<title>XAMPP(?: Version ([\\d\\.]+))?</title>\\;version:\\1"
     ],
-    "icon": "XAMPP.png",
+    "icon": "XAMPP.svg",
     "implies": [
       "Apache HTTP Server",
       "MySQL",
@@ -211,7 +211,7 @@
     "html": [
       "<input type=\"hidden\" name=\"_sys_bind_\\d+\" id=\"_sys_bind_\\d+\" />"
     ],
-    "icon": "xeora.png",
+    "icon": "xeora.svg",
     "implies": [
       "Microsoft ASP.NET"
     ],
@@ -243,7 +243,7 @@
     "headers": {
       "Server": "Xitami(?:/([\\d.]+))?\\;version:\\1"
     },
-    "icon": "Xitami.png",
+    "icon": "Xitami.svg",
     "website": "https://xitami.com"
   },
   "Xiuno BBS": {
@@ -274,7 +274,7 @@
     "html": [
       "<!-- Powered by XMB"
     ],
-    "icon": "XMB.png",
+    "icon": "XMB.svg",
     "website": "https://www.xmbforum.com"
   },
   "Xonic": {
@@ -284,7 +284,7 @@
     "html": [
       "Powered by <a href=\"http://www\\.xonic-solutions\\.de/index\\.php\" target=\"_blank\">xonic-solutions Shopsoftware</a>"
     ],
-    "icon": "xonic.png",
+    "icon": "xonic.svg",
     "meta": {
       "keywords": "xonic-solutions"
     },
@@ -298,7 +298,7 @@
       1
     ],
     "cpe": "cpe:2.3:a:xoops:xoops:*:*:*:*:*:*:*:*",
-    "icon": "XOOPS.png",
+    "icon": "XOOPS.svg",
     "implies": [
       "PHP"
     ],
@@ -349,7 +349,7 @@
     "cats": [
       59
     ],
-    "icon": "XRegExp.png",
+    "icon": "XRegExp.svg",
     "js": {
       "XRegExp.version": "^(.+)$\\;version:\\1"
     },
@@ -570,7 +570,7 @@
       10
     ],
     "description": "Xzero Analytics is a tool for monitoring user journeys, analysing visitor sessions, gathering heatmaps, and more, enabling the observation and evolution of site traffic.",
-    "icon": "XZeroAnalytics.png",
+    "icon": "XZeroAnalytics.svg",
     "js": {
       "xzero-analytics": ""
     },

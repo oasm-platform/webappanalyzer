@@ -899,7 +899,7 @@
       36
     ],
     "description": "Samhub is a Swedish data/advertising platform whose collection runs on dep-x.com and brainnordic.com hosts.",
-    "icon": "Samhub.png",
+    "icon": "Samhub.svg",
     "website": "https://samhub.io",
     "xhr": [
       "(?:\\.dep-x\\.com|\\.brainnordic\\.com)"
@@ -1115,7 +1115,7 @@
       1
     ],
     "description": "Sapren is a CMS produced by PHP, Laravel framework and MySQL.",
-    "icon": "Sapren.png",
+    "icon": "Sapren.svg",
     "implies": [
       "Laravel",
       "PHP",
@@ -1181,7 +1181,7 @@
     "cats": [
       1
     ],
-    "icon": "Sarka-SPIP.png",
+    "icon": "Sarka-SPIP.svg",
     "implies": [
       "SPIP"
     ],
@@ -1227,7 +1227,7 @@
     "dom": [
       "iframe[src*='satori.segs.jp/']"
     ],
-    "icon": "Satori.png",
+    "icon": "Satori.svg",
     "js": {
       "SatoriForm": ""
     },
@@ -1366,7 +1366,7 @@
       27
     ],
     "description": "Scala is a general-purpose programming language providing support for both object-oriented programming and functional programming.",
-    "icon": "Scala.png",
+    "icon": "Scala.svg",
     "website": "https://www.scala-lang.org"
   },
   "Scalapay": {
@@ -1535,7 +1535,7 @@
     "dom": [
       "a[href*='schedulicity.com/scheduling/']"
     ],
-    "icon": "Schedulicity.png",
+    "icon": "Schedulicity.svg",
     "scripts": [
       "api\\.schedulicity\\.com"
     ],
@@ -1603,7 +1603,7 @@
       "Server": "Scientific Linux",
       "X-Powered-By": "Scientific Linux"
     },
-    "icon": "Scientific Linux.png",
+    "icon": "Scientific Linux.svg",
     "website": "https://scientificlinux.org"
   },
   "Scissor Themes Writee": {
@@ -1614,7 +1614,7 @@
     "dom": [
       "link#WRT-style-css"
     ],
-    "icon": "Scissor Themes.png",
+    "icon": "Scissor Themes.svg",
     "pricing": [
       "freemium",
       "onetime"
@@ -1688,7 +1688,7 @@
       5
     ],
     "description": "Scrapive is an on-site and WhatsApp marketing platform that provides sales and conversion optimization solutions for ecommerce websites.",
-    "icon": "Scrapive.png",
+    "icon": "Scrapive.svg",
     "js": {
       "__SCRAPIVE_EMBED__": "",
       "__SCRAPIVE_LOADED__": ""
@@ -1741,7 +1741,7 @@
       59
     ],
     "cpe": "cpe:2.3:a:script.aculo.us:script.aculo.us:*:*:*:*:*:*:*:*",
-    "icon": "script.aculo.us.png",
+    "icon": "script.aculo.us.svg",
     "js": {
       "Scriptaculous.Version": "^(.+)$\\;version:\\1"
     },
@@ -1885,7 +1885,7 @@
     "cats": [
       1
     ],
-    "icon": "SeamlessCMS.png",
+    "icon": "SeamlessCMS.svg",
     "meta": {
       "generator": "^Seamless\\.?CMS"
     },
@@ -2120,7 +2120,7 @@
     "dom": [
       "div#shopify-section-app-optimization"
     ],
-    "icon": "Sections-Design.png",
+    "icon": "Sections-Design.svg",
     "implies": [
       "Shopify"
     ],
@@ -2274,7 +2274,7 @@
       73
     ],
     "description": "Segmanta is a mobile-first survey platform designed for product feedback, brand awareness and concept testing research.",
-    "icon": "Segmanta.png",
+    "icon": "Segmanta.svg",
     "js": {
       "SEGMANTA__DYNAMIC_EMBED_CONFIG": "",
       "SEGMANTA__USER_METADATA": ""
@@ -2416,7 +2416,7 @@
       102
     ],
     "description": "Seko OmniReturns is an online portal used on ecommerce websites for customers to create returns and shipping labels globally. Seko is a global logistics company offering both the technology and reverse logistics.",
-    "icon": "Seko OmniReturns.png",
+    "icon": "Seko OmniReturns.svg",
     "implies": [
       "MySQL",
       "PHP"
@@ -2972,7 +2972,7 @@
       32
     ],
     "description": "Sendlane is an email and sms marketing platform for online businesses",
-    "icon": "Sendland.png",
+    "icon": "Sendland.svg",
     "js": {
       "_Sendlane": ""
     },
@@ -3437,7 +3437,7 @@
       1,
       11
     ],
-    "icon": "Serendipity.png",
+    "icon": "Serendipity.svg",
     "implies": [
       "PHP"
     ],
@@ -3671,7 +3671,7 @@
       36
     ],
     "description": "Setupad is a header-bidding monetization platform; sites load its wrapper from stpd.cloud and bid via prebid.setupad.io.",
-    "icon": "Setupad.png",
+    "icon": "Setupad.svg",
     "scriptSrc": [
       "stpd\\.cloud/"
     ],
@@ -3724,7 +3724,7 @@
     "dom": [
       "ins.sevioads"
     ],
-    "icon": "Sevio.png",
+    "icon": "Sevio.svg",
     "js": {
       "sevioads": ""
     },
@@ -3767,7 +3767,7 @@
         "sfera\\.net"
       ]
     },
-    "icon": "Sfera Networks.png",
+    "icon": "Sfera Networks.svg",
     "website": "https://www.sfera.net"
   },
   "shadcn-svelte": {
@@ -3969,7 +3969,7 @@
     "dom": [
       "link[href*='/static-assets/fonts/sharkey-icons/']"
     ],
-    "icon": "Sharkey.png",
+    "icon": "Sharkey.svg",
     "oss": true,
     "website": "https://joinsharkey.org"
   },
@@ -4152,7 +4152,7 @@
       "<title>Shell In A Box</title>",
       "must be enabled for ShellInABox</noscript>"
     ],
-    "icon": "ShellInABox.png",
+    "icon": "ShellInABox.svg",
     "js": {
       "ShellInABox": ""
     },
@@ -4343,7 +4343,7 @@
       100
     ],
     "description": "ShipTection is the easiest way to offer shipping protection on your Shopify site.",
-    "icon": "ShipTection.png",
+    "icon": "ShipTection.svg",
     "implies": [
       "Shopify"
     ],
@@ -4603,7 +4603,7 @@
       "<body class=\"shopatron",
       "<img[^>]+mediacdn\\.shopatron\\.com\\;confidence:50"
     ],
-    "icon": "Shopatron.png",
+    "icon": "Shopatron.svg",
     "js": {
       "shptUrl": ""
     },
@@ -4945,7 +4945,7 @@
       79
     ],
     "description": "Shopify Geolocation App makes language and country recommendations to your customers based on their geographic location and browser or device language.",
-    "icon": "Shopify Geolocation App.png",
+    "icon": "Shopify Geolocation App.svg",
     "implies": [
       "Shopify"
     ],
@@ -5447,7 +5447,7 @@
     "dom": [
       "link[href*='content.shoprunner.com']"
     ],
-    "icon": "Shoprunner.png",
+    "icon": "Shoprunner.svg",
     "js": {
       "_shoprunner_com": "",
       "_shoprunner_com.version": "([\\d\\.]+)\\;version:\\1"
@@ -5929,7 +5929,7 @@
       59
     ],
     "description": "A Markdown to HTML converter written in Javascript.",
-    "icon": "Showdown.png",
+    "icon": "Showdown.svg",
     "js": {
       "showdown": ""
     },
@@ -6050,7 +6050,7 @@
       17
     ],
     "description": "sIFR is a JavaScript and Adobe Flash dynamic web fonts implementation.",
-    "icon": "sIFR.png",
+    "icon": "sIFR.svg",
     "scriptSrc": [
       "sifr\\.js"
     ],
@@ -6148,7 +6148,7 @@
       42
     ],
     "description": "Signal is a cross-platform encrypted messaging service.",
-    "icon": "signal.png",
+    "icon": "signal.svg",
     "js": {
       "signalData": ""
     },
@@ -6452,7 +6452,7 @@
         "text": "^SMF\\s([\\d\\.]+)\\;version:\\1"
       }
     },
-    "icon": "Simple Machines Forum.png",
+    "icon": "Simple Machines Forum.svg",
     "implies": [
       "PHP"
     ],
@@ -6735,7 +6735,7 @@
     "cats": [
       1
     ],
-    "icon": "SIMsite.png",
+    "icon": "SIMsite.svg",
     "meta": {
       "SIM.medium": ""
     },
@@ -6950,7 +6950,7 @@
     "cats": [
       10
     ],
-    "icon": "Site Meter.png",
+    "icon": "Site Meter.svg",
     "scriptSrc": [
       "sitemeter\\.com/js/counter\\.js\\?site="
     ],
@@ -6977,7 +6977,7 @@
       78
     ],
     "description": "Site24x7 is a cloud-based website and server monitoring platform.",
-    "icon": "Site24x7.png",
+    "icon": "Site24x7.svg",
     "js": {
       "S247RumQueueImpl": "",
       "s247RUM": "",
@@ -7218,7 +7218,7 @@
     "dom": [
       "img[src*='/wp-content/plugins/siteguard/']"
     ],
-    "icon": "SiteGuard WP Plugin.png",
+    "icon": "SiteGuard WP Plugin.svg",
     "requires": [
       "WordPress"
     ],
@@ -7429,7 +7429,7 @@
     ],
     "cpe": "cpe:2.3:a:sitepark:information_enterprise_server:*:*:*:*:*:*:*:*",
     "description": "Sitepark IES is a content management system written in PHP and paired with a MySQL database.",
-    "icon": "Sitepark.png",
+    "icon": "Sitepark.svg",
     "implies": [
       "Lucene",
       "MySQL"
@@ -7447,7 +7447,7 @@
       1
     ],
     "description": "Sitepark InfoSite is a content management system and complete application of Sitepark IES which written in PHP and paired with a MySQL database.",
-    "icon": "Sitepark.png",
+    "icon": "Sitepark.svg",
     "implies": [
       "Sitepark IES"
     ],
@@ -7637,7 +7637,7 @@
     "cats": [
       1
     ],
-    "icon": "Sivuviidakko.png",
+    "icon": "Sivuviidakko.svg",
     "meta": {
       "generator": "Sivuviidakko"
     },
@@ -7761,7 +7761,7 @@
     "html": [
       "(?:<a [^>]*href=\"[^/]*//[^/]*serving-sys\\.com/|<img [^>]*src=\"[^/]*//[^/]*serving-sys\\.com/)"
     ],
-    "icon": "Sizmek.png",
+    "icon": "Sizmek.svg",
     "scriptSrc": [
       "serving-sys\\.com/"
     ],
@@ -7862,7 +7862,7 @@
       "cms-name": "^Skilldo$",
       "cms-version": "([\\d\\.]+)\\;version:\\1\\;confidence:0"
     },
-    "icon": "Skilldo.png",
+    "icon": "Skilldo.svg",
     "implies": [
       "PHP",
       "MySQL"
@@ -7918,7 +7918,7 @@
       100
     ],
     "description": "Skio helps brands on Shopify sell subscriptions without ripping their hair out.",
-    "icon": "Skio.png",
+    "icon": "Skio.svg",
     "implies": [
       "Shopify"
     ],
@@ -8343,7 +8343,7 @@
       59
     ],
     "description": "A touch slideout navigation menu for your mobile web apps.",
-    "icon": "slideout.png",
+    "icon": "slideout.svg",
     "js": {
       "slideout": ""
     },
@@ -8408,7 +8408,7 @@
     "dom": [
       "div.ss-values, div.ss-deselect.ss-hide"
     ],
-    "icon": "SlimSelect.png",
+    "icon": "SlimSelect.svg",
     "website": "https://slimselectjs.com"
   },
   "Slim SEO": {
@@ -8437,7 +8437,7 @@
     "html": [
       "<link [^>]*href=\"[^/]*slimbox(?:-rtl)?\\.css"
     ],
-    "icon": "Slimbox.png",
+    "icon": "Slimbox.svg",
     "implies": [
       "MooTools"
     ],
@@ -8456,7 +8456,7 @@
     "html": [
       "<link [^>]*href=\"[^/]*slimbox2(?:-rtl)?\\.css"
     ],
-    "icon": "Slimbox.png",
+    "icon": "Slimbox.svg",
     "implies": [
       "jQuery"
     ],
@@ -8673,7 +8673,7 @@
       77
     ],
     "description": "Smarter Click is a marketing technology company.",
-    "icon": "Smarter Click.png",
+    "icon": "Smarter Click.svg",
     "js": {
       "$smcInstall": "",
       "$smcT5": "",
@@ -8696,7 +8696,7 @@
     "html": [
       "<link rel=\"dns-prefetch\" href=\"//static\\.smartframe\\.io\""
     ],
-    "icon": "SmartFrame.png",
+    "icon": "SmartFrame.svg",
     "website": "https://smartframe.io"
   },
   "SmartFront": {
@@ -8842,7 +8842,7 @@
         "smartsheet-site-validation="
       ]
     },
-    "icon": "Smartsheet.png",
+    "icon": "Smartsheet.svg",
     "saas": true,
     "website": "https://www.smartsheet.com"
   },
@@ -8853,7 +8853,7 @@
     "html": [
       "<[^>]+/smartsite\\.(?:dws|shtml)\\?id="
     ],
-    "icon": "SmartSite.png",
+    "icon": "SmartSite.svg",
     "meta": {
       "author": "Redacteur SmartInstant"
     },
@@ -8890,7 +8890,7 @@
     "cats": [
       6
     ],
-    "icon": "Smartstore.biz.png",
+    "icon": "Smartstore.biz.svg",
     "scriptSrc": [
       "smjslib\\.js"
     ],
@@ -8940,7 +8940,7 @@
       6
     ],
     "description": "SmartWeb is an ecommerce platform from Denmark.",
-    "icon": "SmartWeb.png",
+    "icon": "SmartWeb.svg",
     "meta": {
       "generator": "^SmartWeb$"
     },
@@ -9147,7 +9147,7 @@
     "headers": {
       "Server": "Snap/([.\\d]+)\\;version:\\1"
     },
-    "icon": "Snap.png",
+    "icon": "Snap.svg",
     "implies": [
       "Haskell"
     ],
@@ -9337,7 +9337,7 @@
     "cats": [
       1
     ],
-    "icon": "sNews.png",
+    "icon": "sNews.svg",
     "meta": {
       "generator": "sNews"
     },
@@ -9437,7 +9437,7 @@
       29
     ],
     "description": "SniperFast is instant search system for ecommerce sites.",
-    "icon": "SniperFast.png",
+    "icon": "SniperFast.svg",
     "js": {
       "sniperEnableSearch": "",
       "sniper_search_key": "",
@@ -9633,7 +9633,7 @@
       "<iframe[^>]*src=[^>]*widgets\\.sociablekit\\.com",
       "<img[^>]*src=[^>]*images\\.sociablekit\\.com"
     ],
-    "icon": "SociableKIT.png",
+    "icon": "SociableKIT.svg",
     "scriptSrc": [
       "widgets\\.sociablekit\\.com"
     ],
@@ -9647,7 +9647,7 @@
     "dom": [
       "a[href*='www.socialpinpoint.com']"
     ],
-    "icon": "socialpinpoint.png",
+    "icon": "socialpinpoint.svg",
     "pricing": [
       "poa"
     ],
@@ -9823,7 +9823,7 @@
       59
     ],
     "description": "SockJS is a browser-based JavaScript library that offers a WebSocket-like communication interface for applications.",
-    "icon": "SockJS.png",
+    "icon": "SockJS.svg",
     "js": {
       "SockJS.CLOSED": "",
       "SockJS.version": "([\\d\\.]+)\\;version:\\1"
@@ -9946,7 +9946,7 @@
       91
     ],
     "description": "Soisy is a buy now, pay later solution provider.",
-    "icon": "Soisy.png",
+    "icon": "Soisy.svg",
     "pricing": [
       "payg"
     ],
@@ -10169,7 +10169,7 @@
       16,
       36
     ],
-    "icon": "Solve Media.png",
+    "icon": "Solve Media.svg",
     "js": {
       "ACPuzzle": "",
       "_ACPuzzle": "",
@@ -10233,14 +10233,14 @@
       "recurring"
     ],
     "website": "https://www.solvexo.store",
-    "icon": "Solvexo.png"
+    "icon": "Solvexo.svg"
   },
   "Solvvy": {
     "cats": [
       52
     ],
     "description": "Solvvy provides live chat and chatbot services.",
-    "icon": "solvvy.png",
+    "icon": "solvvy.svg",
     "js": {
       "Solvvy": ""
     },
@@ -10274,7 +10274,7 @@
     "html": [
       "<iframe [^>]*src=[^>]*content\\.sonares\\.org/[^\"/]+"
     ],
-    "icon": "Sonares.png",
+    "icon": "Sonares.svg",
     "website": "https://sonares.org/"
   },
   "SonarQube": {
@@ -10370,7 +10370,7 @@
       36
     ],
     "description": "Sonobi is an ad technology developer that designs advertising tools and solutions for the media publishers, brand advertisers and media agencies.",
-    "icon": "Sonobi.png",
+    "icon": "Sonobi.svg",
     "saas": true,
     "website": "https://sonobi.com",
     "xhr": [
@@ -10585,7 +10585,7 @@
     "cats": [
       59
     ],
-    "icon": "SoundManager.png",
+    "icon": "SoundManager.svg",
     "js": {
       "BaconPlayer": "",
       "SoundManager": "",
@@ -10680,7 +10680,7 @@
     "dom": [
       "link[href*='sparkcms.com.au']"
     ],
-    "icon": "Spark.png",
+    "icon": "Spark.svg",
     "oss": false,
     "scriptSrc": [
       "/spark-scripts/"
@@ -10813,7 +10813,7 @@
     "headers": {
       "X-Firefox-Spdy": "\\d\\.\\d"
     },
-    "icon": "SPDY.png",
+    "icon": "SPDY.svg",
     "website": "https://chromium.org/spdy"
   },
   "SpeakPipe": {
@@ -11114,7 +11114,7 @@
       80
     ],
     "description": "SpicePress is a responsive and fully customizable business template by SpiceThemes.",
-    "icon": "SpiceThemes.png",
+    "icon": "SpiceThemes.svg",
     "pricing": [
       "freemium",
       "onetime"
@@ -11209,7 +11209,7 @@
       25
     ],
     "description": "Configurable JavaScript/CSS spinner that can be used as a resolution-independent loading indicator",
-    "icon": "spin.js.png",
+    "icon": "spin.js.svg",
     "oss": true,
     "scriptSrc": [
       "spin(?:\\.min)?\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1"
@@ -11235,7 +11235,7 @@
       10
     ],
     "description": "Spinnakr is a startup with a platform designed to personalise messages on blogs and websites.",
-    "icon": "Spinnakr.png",
+    "icon": "Spinnakr.svg",
     "js": {
       "_spinnakr_site_id": ""
     },
@@ -11636,7 +11636,7 @@
         }
       }
     },
-    "icon": "SpotX.png",
+    "icon": "SpotX.svg",
     "js": {
       "SpotX.VERSION": "([\\d.]+)\\;version:\\1"
     },
@@ -11941,7 +11941,7 @@
     "dom": [
       "iframe[src*='.sproutstudio.com']"
     ],
-    "icon": "SproutStudio.png",
+    "icon": "SproutStudio.svg",
     "website": "https://getsproutstudio.com"
   },
   "Spruce": {
@@ -12122,7 +12122,7 @@
     "html": [
       "(?:<title>SQL Buddy</title>|<[^>]+onclick=\"sideMainClick\\(\"home\\.php)"
     ],
-    "icon": "SQL Buddy.png",
+    "icon": "SQL Buddy.svg",
     "implies": [
       "PHP"
     ],
@@ -12133,7 +12133,7 @@
       34
     ],
     "cpe": "cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*",
-    "icon": "SQLite.png",
+    "icon": "SQLite.svg",
     "website": "https://www.sqlite.org"
   },
   "Sqreen": {
@@ -12360,7 +12360,7 @@
     "html": [
       "<small>SquirrelMail version ([.\\d]+)[^<]*<br \\;version:\\1"
     ],
-    "icon": "SquirrelMail.png",
+    "icon": "SquirrelMail.svg",
     "implies": [
       "PHP"
     ],
@@ -13032,7 +13032,7 @@
       77
     ],
     "description": "SteelHouse is an advertising software company which provides services for brands, agencies, and direct marketers.",
-    "icon": "SteelHouse.png",
+    "icon": "SteelHouse.svg",
     "pricing": [
       "poa"
     ],
@@ -13099,7 +13099,7 @@
       51
     ],
     "description": "Stencil is an AI app builder that creates, hosts and publishes web apps from a plain-language description.",
-    "icon": "hellostencil.png",
+    "icon": "hellostencil.svg",
     "meta": {
       "generator": "^Stencil \\(hellostencil\\.com\\)$"
     },
@@ -13123,7 +13123,7 @@
     "headers": {
       "X-Powered-By": "^SterkCommerce$"
     },
-    "icon": "SterkCommerce.png",
+    "icon": "SterkCommerce.svg",
     "implies": [
       "Next.js",
       "React"
@@ -13688,7 +13688,7 @@
       96
     ],
     "description": "StoryStream is a content curation platform that specialises in user generated content.",
-    "icon": "StoryStream.png",
+    "icon": "StoryStream.svg",
     "pricing": [
       "low",
       "recurring"
@@ -13731,7 +13731,7 @@
     "cats": [
       12
     ],
-    "icon": "strapdown.js.png",
+    "icon": "strapdown.js.svg",
     "implies": [
       "Bootstrap",
       "Google Code Prettify"
@@ -13888,7 +13888,7 @@
     "html": [
       "\\.streamonkey\\.net/"
     ],
-    "icon": "streaMonkey.png",
+    "icon": "streaMonkey.svg",
     "js": {
       "StreamPlayer": ""
     },
@@ -14255,7 +14255,7 @@
       14
     ],
     "description": "SublimeVideo is a framework for HTML5 Video Player.",
-    "icon": "SublimeVideo.png",
+    "icon": "SublimeVideo.svg",
     "js": {
       "sublimevideo": ""
     },
@@ -14283,7 +14283,7 @@
     "headers": {
       "X-Powered-CMS": "Subrion CMS"
     },
-    "icon": "Subrion.png",
+    "icon": "Subrion.svg",
     "implies": [
       "PHP"
     ],
@@ -14462,7 +14462,7 @@
       53
     ],
     "description": "SuiteDash is an all-in-one business/CRM and client portal platform whose portals and embedded forms are hosted on app.suitedash.com.",
-    "icon": "SuiteDash.png",
+    "icon": "SuiteDash.svg",
     "scriptSrc": [
       "app\\.suitedash\\.com"
     ],
@@ -14544,7 +14544,7 @@
       32
     ],
     "description": "Sumo is a plugin offering set of marketing tools to automate a website's growth. These tools help drive extra traffic, engage visitors, increase email subscribers and build community.",
-    "icon": "Sumo.png",
+    "icon": "Sumo.svg",
     "js": {
       "sumo": "",
       "sumome": ""
@@ -14705,7 +14705,7 @@
       87
     ],
     "description": "Super Socializer is a multipurpose social media plugin for WordPress.",
-    "icon": "Super Socializer.png",
+    "icon": "Super Socializer.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -14800,7 +14800,7 @@
         "bgdns\\.net"
       ]
     },
-    "icon": "SuperHosting.BG.png",
+    "icon": "SuperHosting.BG.svg",
     "website": "https://www.superhosting.bg"
   },
   "SuperHote": {
@@ -14876,7 +14876,7 @@
     "cats": [
       25
     ],
-    "icon": "Supersized.png",
+    "icon": "Supersized.svg",
     "scriptSrc": [
       "supersized(?:\\.([\\d.]*[\\d]))?.*\\.js\\;version:\\1"
     ],
@@ -15139,7 +15139,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/svg-support/']"
     ],
-    "icon": "SVG Support.png",
+    "icon": "SVG Support.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -15295,7 +15295,7 @@
         }
       }
     },
-    "icon": "SweetAlert.png",
+    "icon": "SweetAlert.svg",
     "oss": true,
     "scriptSrc": [
       "sweet(?:-)?alert(?:\\.min)?\\.js"
@@ -15515,7 +15515,7 @@
         "\\.swizzonic\\.ch"
       ]
     },
-    "icon": "Swizzonic.png",
+    "icon": "Swizzonic.svg",
     "website": "https://swizzonic.ch"
   },
   "Swoogo": {
@@ -15829,7 +15829,7 @@
     "html": [
       "<(?:script|link)[^>]*sh(?:Core|Brush|ThemeDefault)"
     ],
-    "icon": "SyntaxHighlighter.png",
+    "icon": "SyntaxHighlighter.svg",
     "js": {
       "SyntaxHighlighter": ""
     },

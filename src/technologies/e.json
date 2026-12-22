@@ -745,7 +745,7 @@
       6
     ],
     "description": "eCaupo is no delivery portal, but your own shop.",
-    "icon": "eCaupo.png",
+    "icon": "eCaupo.svg",
     "pricing": [
       "low",
       "recurring",
@@ -1084,7 +1084,7 @@
       92
     ],
     "description": "Edgemesh is web acceleration platform for e-commerce brands",
-    "icon": "Edgemesh.png",
+    "icon": "Edgemesh.svg",
     "js": {
       "edgemesh": ""
     },
@@ -1332,7 +1332,7 @@
       71
     ],
     "description": "Effiliation is a performance marketing platform and affiliate network that facilitates partnerships between advertisers and publishers for commission-based promotion of products and services.",
-    "icon": "Effiliation.png",
+    "icon": "Effiliation.svg",
     "pricing": [
       "poa"
     ],
@@ -1595,7 +1595,7 @@
     "headers": {
       "X-Elcodi": ""
     },
-    "icon": "Elcodi.png",
+    "icon": "Elcodi.svg",
     "implies": [
       "PHP",
       "Symfony"
@@ -1628,7 +1628,7 @@
       1
     ],
     "cpe": "cpe:2.3:a:eleanor-cms:eleanor_cms:*:*:*:*:*:*:*:*",
-    "icon": "Eleanor CMS.png",
+    "icon": "Eleanor CMS.svg",
     "implies": [
       "PHP"
     ],
@@ -1718,7 +1718,7 @@
     "dom": [
       "link[href*='/wp-content/plugins/addon-elements-for-elementor-page-builder/']"
     ],
-    "icon": "Elementor Addon Elements.png",
+    "icon": "Elementor Addon Elements.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -2065,7 +2065,7 @@
     "html": [
       "<title>ELOG Logbook Selection</title>"
     ],
-    "icon": "ELOG.png",
+    "icon": "ELOG.svg",
     "website": "https://midas.psi.ch/elog"
   },
   "ELOG HTTP": {
@@ -2075,7 +2075,7 @@
     "headers": {
       "Server": "ELOG HTTP ?([\\d.-]+)?\\;version:\\1"
     },
-    "icon": "ELOG.png",
+    "icon": "ELOG.svg",
     "implies": [
       "ELOG"
     ],
@@ -2168,7 +2168,7 @@
     "dom": [
       "link#eeb-css-frontend-css, link[href*='/wp-content/plugins/email-encoder-bundle/']"
     ],
-    "icon": "Email Encoder for Wordpress.png",
+    "icon": "Email Encoder for Wordpress.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -2223,7 +2223,7 @@
       75
     ],
     "description": "EmailOctopus is an email marketing and newsletter service whose signup forms are embedded on customer websites.",
-    "icon": "EmailOctopus.png",
+    "icon": "EmailOctopus.svg",
     "js": {
       "emailOctopus": "",
       "emailoctopus": ""
@@ -2387,7 +2387,7 @@
     "dom": [
       "#embedpress-css, #embedpress-elementor-css-css, #embedpress_blocks-cgb-style-css-css, link[href*='/wp-content/plugins/embedpress/']"
     ],
-    "icon": "EmbedPress.png",
+    "icon": "EmbedPress.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -2491,7 +2491,7 @@
       1
     ],
     "description": "Emergent is an AI-powered, no-code platform that lets users build functional web apps from natural language prompts instead of writing code.",
-    "icon": "Emergent.png",
+    "icon": "Emergent.svg",
     "scriptSrc": [
       "assets\\.emergent\\.sh"
     ],
@@ -2696,7 +2696,7 @@
     "dom": [
       "a[href*='.enamad.ir/'][target='_blank'], div.e-namad-widget-wrapper, img[src*='.enamad.ir/']"
     ],
-    "icon": "eNamad.png",
+    "icon": "eNamad.svg",
     "meta": {
       "enamad": "^\\d+$"
     },
@@ -2711,7 +2711,7 @@
       "encheventsnippet": ""
     },
     "description": "Encharge is a marketing automation platform that sends behavior-based emails and tracks website visitor activity.",
-    "icon": "Encharge.png",
+    "icon": "Encharge.svg",
     "js": {
       "EncTracking": "",
       "EnchargeTracking": ""
@@ -2733,7 +2733,7 @@
     "headers": {
       "x-endurance-cache-level": ""
     },
-    "icon": "endurance-cache.png",
+    "icon": "endurance-cache.svg",
     "oss": true,
     "requires": [
       "WordPress"
@@ -2797,7 +2797,7 @@
     "cats": [
       10
     ],
-    "icon": "Engagio.png",
+    "icon": "Engagio.svg",
     "scriptSrc": [
       "web-analytics\\.engagio\\.com/js/ei\\.js",
       "web-analytics\\.engagio\\.com/api/"
@@ -2828,7 +2828,7 @@
     "headers": {
       "X-Server-Powered-By": "^Engintron$"
     },
-    "icon": "engintron.png",
+    "icon": "engintron.svg",
     "requires": [
       "Nginx"
     ],
@@ -3017,7 +3017,7 @@
       42
     ],
     "description": "Ensighten is a solution that enables secure management, implementation and control of website technologies.",
-    "icon": "ensighten.png",
+    "icon": "ensighten.svg",
     "scriptSrc": [
       "//nexus\\.ensighten\\.com/"
     ],
@@ -3077,7 +3077,7 @@
       99
     ],
     "description": "",
-    "icon": "Envialia.png",
+    "icon": "Envialia.svg",
     "requiresCategory": [
       6
     ],
@@ -3234,7 +3234,7 @@
       26
     ],
     "description": "Enyo is an open-source JavaScript framework for cross-platform for mobile, desktop, TV and web applications.",
-    "icon": "Enyo.png",
+    "icon": "Enyo.svg",
     "js": {
       "enyo": ""
     },
@@ -3586,7 +3586,7 @@
     "cats": [
       36
     ],
-    "icon": "Eskimi.png",
+    "icon": "Eskimi.svg",
     "scripts": [
       "eskimi\\.com"
     ],
@@ -3648,7 +3648,7 @@
     "dom": [
       "a[href*='www.essent.com'][target='_blank']"
     ],
-    "icon": "Essent.png",
+    "icon": "Essent.svg",
     "meta": {
       "GENERATOR": "^Essent® SiteBuilder Pro$"
     },
@@ -3667,7 +3667,7 @@
     "dom": [
       " a[href*='.essentialaccessibility.com'] > img"
     ],
-    "icon": "eSSENTIAL Accessibility.png",
+    "icon": "eSSENTIAL Accessibility.svg",
     "pricing": [
       "poa"
     ],
@@ -3712,7 +3712,7 @@
     "html": [
       "<div[^>]+class=[\"']wp-block-essential-blocks-*"
     ],
-    "icon": "essential-blocks.png",
+    "icon": "essential-blocks.svg",
     "requires": [
       "WordPress"
     ],
@@ -3738,7 +3738,7 @@
       10
     ],
     "description": "eStat Streaming is Médiamétrie's streaming audio/video audience measurement tag used by French radio, TV and media websites.",
-    "icon": "eStat Streaming.png",
+    "icon": "eStat Streaming.svg",
     "js": {
       "eStat_PJS": "",
       "_eStat_Whap_loaded_func": "",
@@ -3817,7 +3817,7 @@
     "headers": {
       "X-Drectory-Script": "^eSyndiCat"
     },
-    "icon": "eSyndiCat.png",
+    "icon": "eSyndiCat.svg",
     "implies": [
       "PHP"
     ],
@@ -4239,7 +4239,7 @@
     "dom": [
       "a[href*='info.evidon.com/pub_info/']"
     ],
-    "icon": "Evidon.png",
+    "icon": "Evidon.svg",
     "js": {
       "EB.EvidonConsent": "",
       "evidon": ""
@@ -4382,7 +4382,7 @@
       92
     ],
     "description": "EWWW Image Optimizer is an image optimisation WordPress plugin designed to improve the performance of your website.",
-    "icon": "EWWW Image Optimizer.png",
+    "icon": "EWWW Image Optimizer.svg",
     "js": {
       "ewww_webp_supported": ""
     },
@@ -4519,7 +4519,7 @@
       100
     ],
     "description": "Exemptify allows you to conduct proper EU B2B transactions by validating EU VAT IDs.",
-    "icon": "Exemptify.png",
+    "icon": "Exemptify.svg",
     "implies": [
       "Shopify"
     ],
@@ -4541,7 +4541,7 @@
     "cats": [
       25
     ],
-    "icon": "Exhibit.png",
+    "icon": "Exhibit.svg",
     "js": {
       "Exhibit": "",
       "Exhibit.version": "^(.+)$\\;version:\\1"
@@ -4622,7 +4622,7 @@
       36
     ],
     "description": "ExoClick is a Barcelona-based online advertising company, which provides online advertising services to both advertisers and publishers.",
-    "icon": "ExoClick.png",
+    "icon": "ExoClick.svg",
     "meta": {
       "exoclick-site-verification": ""
     },
@@ -4640,7 +4640,7 @@
       1
     ],
     "cpe": "cpe:2.3:a:experiencedcms:experiencedcms:*:*:*:*:*:*:*:*",
-    "icon": "experiencedCMS_Logo.png",
+    "icon": "experiencedCMS_Logo.svg",
     "implies": [
       "PHP"
     ],
@@ -4769,7 +4769,7 @@
     "dom": [
       "link[href*='/plugins/extendify/'], #extendify-utility-styles-css"
     ],
-    "icon": "Extendify.png",
+    "icon": "Extendify.svg",
     "oss": true,
     "requires": [
       "WordPress"

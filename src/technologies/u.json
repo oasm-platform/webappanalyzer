@@ -35,7 +35,7 @@
     "cats": [
       6
     ],
-    "icon": "Ubercart.png",
+    "icon": "Ubercart.svg",
     "implies": [
       "Drupal"
     ],
@@ -118,7 +118,7 @@
       6
     ],
     "description": "Ueeshop is a ecommerce platform from China.",
-    "icon": "Ueeshop.png",
+    "icon": "Ueeshop.svg",
     "js": {
       "ueeshop_config": ""
     },
@@ -204,7 +204,7 @@
       99
     ],
     "description": "UK Mail is a postal service company operating in the United Kingdom.",
-    "icon": "UK Mail.png",
+    "icon": "UK Mail.svg",
     "requiresCategory": [
       6
     ],
@@ -224,7 +224,7 @@
         "\\.ukfast\\.net"
       ]
     },
-    "icon": "UKFast.png",
+    "icon": "UKFast.svg",
     "pricing": [
       "recurring",
       "payg"
@@ -358,7 +358,7 @@
       87
     ],
     "description": "Ultimate GDPR & CCPA is a compliance toolkit for WordPress by createIT",
-    "icon": "Ultimate GDPR & CCPA.png",
+    "icon": "Ultimate GDPR & CCPA.svg",
     "js": {
       "ct_ultimate_gdpr_cookie": ""
     },
@@ -390,7 +390,7 @@
       87
     ],
     "description": "Ultimately Social (Share Buttons & Sharing Icons) is a plugin that allows you to place fancy social media icons and buttons on your WordPress website.",
-    "icon": "UltimatelySocial.png",
+    "icon": "UltimatelySocial.svg",
     "pricing": [
       "freemium",
       "onetime"
@@ -742,7 +742,7 @@
     "excludes": [
       "Lodash"
     ],
-    "icon": "Underscore.js.png",
+    "icon": "Underscore.js.svg",
     "js": {
       "_.VERSION": "^(.+)$\\;confidence:0\\;version:\\1",
       "_.restArguments": ""
@@ -757,7 +757,7 @@
       80
     ],
     "description": "Understrap is a renowned WordPress starter theme framework that combined Underscores and Bootstrap.",
-    "icon": "Understrap.png",
+    "icon": "Understrap.svg",
     "implies": [
       "Bootstrap",
       "Underscore.js"
@@ -931,7 +931,7 @@
     "headers": {
       "Server": "Unix"
     },
-    "icon": "UNIX.png",
+    "icon": "UNIX.svg",
     "website": "https://unix.org"
   },
   "Unless": {
@@ -1152,7 +1152,7 @@
       25
     ],
     "description": "uPlot is a small, fast chart for time series, lines, areas, ohlc and bars.",
-    "icon": "uPlot.png",
+    "icon": "uPlot.svg",
     "js": {
       "uPlot": ""
     },
@@ -1187,7 +1187,7 @@
       21
     ],
     "description": "uPortal is an open source enterprise portal framework built by and for higher education institutions.",
-    "icon": "uPortal.png",
+    "icon": "uPortal.svg",
     "implies": [
       "Java"
     ],
@@ -1331,7 +1331,7 @@
       98
     ],
     "description": "UpSellit is a performance based lead and cart abandonment recovery solutions.",
-    "icon": "UpSellit.png",
+    "icon": "UpSellit.svg",
     "js": {
       "usi_analytics": "\\;confidence:25",
       "usi_app": "\\;confidence:25",
@@ -1390,7 +1390,7 @@
       80
     ],
     "description": "Zephyr is a WordPress theme developed by UpSolution, a software development company based in Ukraine that specialises in creating themes and plugins for WordPress.",
-    "icon": "UpSolution.png",
+    "icon": "UpSolution.svg",
     "pricing": [
       "onetime"
     ],
@@ -1579,7 +1579,7 @@
     "dom": [
       "iframe[src*='.usablenet.com/pt/']"
     ],
-    "icon": "UsableNet.png",
+    "icon": "UsableNet.svg",
     "js": {
       "enableUsableNetAssistive": ""
     },
@@ -1844,7 +1844,7 @@
     "cats": [
       13
     ],
-    "icon": "UserRules.png",
+    "icon": "UserRules.svg",
     "js": {
       "_usrp": ""
     },
